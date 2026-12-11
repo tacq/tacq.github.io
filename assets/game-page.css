@@ -259,3 +259,28 @@ a:hover, a:focus-visible { color: var(--accent); }
   .btn { transition: none; }
   .btn:hover, .btn:focus-visible { transform: none; }
 }
+
+/* ---------- store buttons + share (released games) ---------- */
+.store-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+.store-btn {
+  display: inline-flex; align-items: center; gap: 0.7rem; min-height: 56px; padding: 0.55rem 1.15rem 0.55rem 0.95rem;
+  border-radius: 12px; background: #000; color: #fff; border: 1px solid rgba(255, 255, 255, 0.35);
+  text-decoration: none; line-height: 1.1; transition: transform 0.12s ease, border-color 0.15s ease;
+}
+.store-btn:hover, .store-btn:focus-visible { border-color: var(--accent); color: #fff; transform: translateY(-1px); }
+.store-btn svg { width: 26px; height: 26px; flex: none; fill: currentColor; }
+.store-btn span { display: flex; flex-direction: column; text-align: left; }
+.store-btn small { font-size: 0.68rem; letter-spacing: 0.02em; opacity: 0.85; }
+.store-btn strong { font-size: 1.12rem; font-weight: 700; letter-spacing: 0.01em; }
+.share { margin-top: 1.6rem; }
+.share h3 { font-size: 0.95rem; margin: 0 0 0.6rem; color: var(--muted); font-weight: 600; }
+.share-row { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; }
+.share-row a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0.45rem 0.9rem; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--card-border); color: var(--text); text-decoration: none; font-size: 0.9rem;
+}
+.share-row a:hover, .share-row a:focus-visible { border-color: var(--accent); }
+.store-links { font-size: 0.9rem; color: var(--muted); margin: 0.8rem 0 0; word-break: break-all; }
+.final .store-row, .final .share-row { justify-content: center; }
+@media (max-width: 520px) { .store-btn { width: 100%; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .store-btn { transition: none; } .store-btn:hover { transform: none; } }

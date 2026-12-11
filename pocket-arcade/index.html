@@ -11,8 +11,9 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self'; style-src 'self' 'nonce-pa-support-20261016'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Pocket Arcade (com.tacq.pocketarcade) — Official Support, Bug Bounty Program (3 Days Ad-Free VIP), and Privacy Policy for Cosmic Merge, Gem Blocks, Sky Stack, and Pin Spin.">
+  <meta name="description" content="Pocket Arcade: 4 free mini games for iPhone and Android (App Store and Google Play). Official Support, Bug Bounty Program (3 Days Ad-Free VIP), and Privacy Policy for Cosmic Merge, Gem Blocks, Sky Stack, and Pin Spin.">
   <meta name="theme-color" content="#080c17">
+  <meta name="apple-itunes-app" content="app-id=6833583547">
   <title>Pocket Arcade · Support &amp; Bug Bounty Program</title>
   <style nonce="pa-support-20261016">
     :root {
@@ -397,6 +398,21 @@
         width: 100%;
       }
     }
+
+    /* store buttons + share (added 2026-12-10) */
+    .store-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.2rem; }
+    .store-btn { display: inline-flex; align-items: center; gap: 0.7rem; min-height: 56px; padding: 0.55rem 1.15rem 0.55rem 0.95rem;
+      border-radius: 12px; background: #000; color: #fff; border: 1px solid rgba(255, 255, 255, 0.35); text-decoration: none; line-height: 1.1; }
+    .store-btn:hover, .store-btn:focus { border-color: var(--accent); color: #fff; }
+    .store-btn svg { width: 26px; height: 26px; flex: none; fill: currentColor; }
+    .store-btn span { display: flex; flex-direction: column; text-align: left; }
+    .store-btn small { font-size: 0.68rem; opacity: 0.85; }
+    .store-btn strong { font-size: 1.12rem; }
+    .share-row { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0.9rem 0 0; }
+    .share-row a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.45rem 0.9rem; border-radius: 999px;
+      background: var(--card-elevated); border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 0.9rem; }
+    .share-row a:hover, .share-row a:focus { border-color: var(--accent); }
+    @media (max-width: 520px) { .store-btn { width: 100%; justify-content: center; } }
   </style>
 </head>
 <body>
@@ -415,7 +431,7 @@
       <!-- APP OVERVIEW -->
       <section class="hero-card" aria-labelledby="app-title">
         <div class="badge-row">
-          <span class="badge">Android &amp; iOS · Godot 4.7</span>
+          <span class="badge">Out now · App Store &amp; Google Play</span>
           <span class="badge">com.tacq.pocketarcade</span>
           <span class="badge gold">🎁 3-Day Ad-Free Bug Bounty</span>
         </div>
@@ -442,6 +458,18 @@
             <p>Orbiting wheel pin-thrower with Moons &amp; Mines.</p>
           </article>
         </div>
+
+        <div class="store-row">
+          <a class="store-btn" href="https://apps.apple.com/app/pocket-arcade-4-mini-games/id6833583547" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17V3zM5 19h14v2H5z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.tacq.pocketarcade" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17V3zM5 19h14v2H5z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+        </div>
+        <ul class="share-row" aria-label="Share Pocket Arcade">
+          <li><a href="https://x.com/intent/post?text=Pocket%20Arcade%3A%204%20original%20mini%20games%20in%20one%20free%20app%20%28Cosmic%20Merge%2C%20Gem%20Blocks%2C%20Sky%20Stack%2C%20Pin%20Spin%29.%20iPhone%20%26%20Android.&amp;url=https%3A%2F%2Ftacq.github.io%2Fpocket-arcade%2F" rel="noopener">Share on X</a></li>
+          <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftacq.github.io%2Fpocket-arcade%2F" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/?text=Pocket%20Arcade%3A%204%20original%20mini%20games%20in%20one%20free%20app%20%28Cosmic%20Merge%2C%20Gem%20Blocks%2C%20Sky%20Stack%2C%20Pin%20Spin%29.%20iPhone%20%26%20Android.%20https%3A%2F%2Ftacq.github.io%2Fpocket-arcade%2F" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftacq.github.io%2Fpocket-arcade%2F" rel="noopener">LINE</a></li>
+          <li><a href="mailto:?subject=Try%20Pocket%20Arcade&amp;body=Pocket%20Arcade%3A%204%20original%20mini%20games%20in%20one%20free%20app%20%28Cosmic%20Merge%2C%20Gem%20Blocks%2C%20Sky%20Stack%2C%20Pin%20Spin%29.%20iPhone%20%26%20Android.%20https%3A%2F%2Ftacq.github.io%2Fpocket-arcade%2F">Email</a></li>
+        </ul>
       </section>
 
       <!-- BUG BOUNTY PROGRAM -->
