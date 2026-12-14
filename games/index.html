@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>TACQ Games — Original Mobile Games for iOS &amp; Android</title>
+  <meta name="description" content="Official studio catalog of TACQ Games. Explore released iOS and Android games — Astra Wing, Echoes of Evidence, Cosmic Merge: Planet Drop, and Pocket Arcade — with official gameplay trailers, screenshots, and upcoming titles.">
+  <meta name="theme-color" content="#060911">
+  <link rel="canonical" href="https://tacq.github.io/games/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TACQ Games — Original Mobile Games">
+  <meta property="og:description" content="Play free, offline-friendly mobile games built for iOS &amp; Android — official trailers, gameplay screenshots, and upcoming releases.">
+  <meta property="og:url" content="https://tacq.github.io/games/">
+  <meta property="og:image" content="https://tacq.github.io/games/astra-wing/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ STUDIO TOP BAR ============ -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="studio-brand" href="#top" aria-label="TACQ Games home">
+        <span class="studio-mark" aria-hidden="true">TQ</span>
+        <span>TACQ <em>GAMES</em></span>
+      </a>
+      <nav class="topnav" aria-label="Games navigation">
+        <a href="#out-now">Out Now</a>
+        <a href="#trailers">Trailers</a>
+        <a href="#in-development">In Development</a>
+        <a href="#studio">Studio</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="back-home" href="../index.html">← Renlong</a>
+        <a class="btn btn-yt btn-sm" href="https://www.youtube.com/@renlongzhang7909" target="_blank" rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          YouTube
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span> Independent Mobile Game Studio · iOS &amp; Android</p>
+            <h1>Original Worlds, <span class="accent">Crafted to Play Anywhere.</span></h1>
+            <p class="hero-lede">
+              From sci-fi bullet-hell fighters and noir detective mysteries to cozy physics puzzles and mech arenas — we build tactile, offline-ready mobile games with no account walls and full 15-language support.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#out-now">Explore Released Games</a>
+              <a class="btn btn-yt" href="https://www.youtube.com/@renlongzhang7909" target="_blank" rel="noopener noreferrer">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+                Watch Official Trailers
+              </a>
+              <a class="btn btn-ghost" href="#in-development">Upcoming Slate</a>
+            </div>
+            <ul class="hero-pills" aria-label="Studio highlights">
+              <li>Free to Play</li>
+              <li>Plays Offline</li>
+              <li>No Account Needed</li>
+              <li>Up to 15 Languages</li>
+              <li>Built with Godot</li>
+            </ul>
+          </div>
+
+          <div class="hero-mosaic" aria-label="Featured released games">
+            <a class="mosaic-tile" href="#game-astra-wing">
+              <img src="astra-wing/trailer-poster-en.jpg" alt="Astra Wing key art">
+              <div class="mosaic-caption">
+                <strong>Astra Wing</strong>
+                <span class="mosaic-pill">Out Now</span>
+              </div>
+            </a>
+            <a class="mosaic-tile" href="#game-echoes">
+              <img src="../echoes-of-evidence/img/key-art.jpg" alt="Echoes of Evidence key art">
+              <div class="mosaic-caption">
+                <strong>Echoes of Evidence</strong>
+                <span class="mosaic-pill">Out Now</span>
+              </div>
+            </a>
+            <a class="mosaic-tile" href="#game-cosmic-merge">
+              <img src="img/cosmic-merge/key-art.jpg" alt="Cosmic Merge: Planet Drop key art">
+              <div class="mosaic-caption">
+                <strong>Cosmic Merge</strong>
+                <span class="mosaic-pill">Out Now</span>
+              </div>
+            </a>
+            <a class="mosaic-tile" href="#game-pocket-arcade">
+              <img src="img/pocket-arcade/key-art.jpg" alt="Pocket Arcade key art">
+              <div class="mosaic-caption">
+                <strong>Pocket Arcade</strong>
+                <span class="mosaic-pill">Out Now</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="telemetry" aria-label="Studio numbers">
+          <div class="stat-card">
+            <span class="stat-val"><span class="accent">4</span> Live</span>
+            <span class="stat-label">Released on App Store &amp; Google Play</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val"><span class="accent">6</span> Upcoming</span>
+            <span class="stat-label">Original titles in active production</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val"><span class="accent">15</span> Languages</span>
+            <span class="stat-label">Global localization across flagship titles</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-val"><span class="accent">100%</span> Offline</span>
+            <span class="stat-label">Play on flights, commutes, anywhere</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERACTIVE FILTER BAR ============ -->
+    <div class="filter-bar">
+      <div class="wrap filter-inner">
+        <div class="filter-tabs" role="group" aria-label="Filter games by status">
+          <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All Games (10)</button>
+          <button type="button" class="filter-tab" data-filter="released" aria-pressed="false">Out Now (4)</button>
+          <button type="button" class="filter-tab" data-filter="upcoming" aria-pressed="false">In Development (6)</button>
+        </div>
+        <span class="filter-meta" id="filter-meta">Showing 10 games (4 out now · 6 in development)</span>
+      </div>
+    </div>
+
+    <!-- ============ SECTION 1: OUT NOW (RELEASED GAMES) ============ -->
+    <section class="catalog-section" id="out-now">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-eyebrow">// Live Catalog</p>
+            <h2>Out Now on Mobile</h2>
+            <p class="sec-sub">Download and play today. Every released title includes official gameplay screenshots and YouTube trailers — click any screenshot to inspect it full-screen.</p>
+          </div>
+        </div>
+
+        <div class="release-stack">
+          <!-- ========== 1. ASTRA WING ========== -->
+          <article class="release-card" id="game-astra-wing">
+            <div class="release-top">
+              <div>
+                <a class="trailer-card" href="https://www.youtube.com/watch?v=D1vKwoDckPQ" target="_blank" rel="noopener noreferrer" aria-label="Watch Astra Wing Official 4K Gameplay Trailer on YouTube">
+                  <img src="astra-wing/trailer-poster-en.jpg" alt="Astra Wing — Official 4K Gameplay Trailer thumbnail">
+                  <span class="play-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                  <div class="trailer-bar">
+                    <span class="trailer-label">Official 4K Gameplay Trailer</span>
+                    <span class="trailer-dur">1:00 · 4K</span>
+                  </div>
+                </a>
+                <div class="extra-videos" aria-label="More Astra Wing videos on YouTube">
+                  <a class="mini-vid-link" href="https://www.youtube.com/watch?v=06OhSK4ZHgE" target="_blank" rel="noopener noreferrer">▶ Cyberpunk Shmup Trailer (0:40)</a>
+                  <a class="mini-vid-link" href="https://www.youtube.com/shorts/Cbb-WkJ52GY" target="_blank" rel="noopener noreferrer">▶ Story Trailer Short</a>
+                  <a class="mini-vid-link" href="https://www.youtube.com/watch?v=-4NXADpJ858" target="_blank" rel="noopener noreferrer">▶ 星翼展开 Showcase (3:24)</a>
+                </div>
+              </div>
+
+              <div>
+                <div class="game-head">
+                  <img class="game-icon" src="astra-wing/icon-192.png" alt="Astra Wing app icon" width="68" height="68">
+                  <div>
+                    <div class="status-row">
+                      <span class="badge badge-live">Out Now</span>
+                      <span class="platform-chip">Android · iOS Coming Soon</span>
+                    </div>
+                    <h3 class="game-title">Astra Wing <span class="muted">· 星翼战姬</span></h3>
+                    <div class="game-subtitle">Vertical Sci-Fi Bullet-Hell Shoot 'em Up</div>
+                  </div>
+                </div>
+
+                <p class="game-desc">
+                  Fly a fighter that evolves mid-battle. Join four ace pilots and tactical AI KAIROS across 15 handcrafted stages and 16 multi-phase bosses to shatter the orbital Sky-Lock. Crisp one-finger controls, black-hole &amp; chrono ultimates, plays offline with zero forced ads.
+                </p>
+
+                <div class="feature-chips">
+                  <span class="chip">4 Ace Pilots</span>
+                  <span class="chip">16 Multi-Phase Bosses</span>
+                  <span class="chip">Mid-Battle Evolution</span>
+                  <span class="chip">No Forced Ads</span>
+                </div>
+
+                <div class="action-row">
+                  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.tacq.cyberwing" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l9.4-9.7L3.6 2.3zm10.6 8.5 3.1-3.1-11-6.2 7.9 9.3zm0 2.4-7.9 9.3 11-6.2-3.1-3.1zm4.4-4.2-2.7 2.8 2.7 2.8 2.9-1.6a1.4 1.4 0 0 0 0-2.4l-2.9-1.6z"/></svg>
+                    Google Play
+                  </a>
+                  <a class="btn btn-yt" href="https://www.youtube.com/watch?v=D1vKwoDckPQ" target="_blank" rel="noopener noreferrer">
+                    ▶ Watch Trailer
+                  </a>
+                  <a class="btn btn-store" href="astra-wing.html">Official Game Page →</a>
+                </div>
+
+                <div class="meta-links">
+                  <a href="astra-wing.html#trailer">Watch Embedded Trailer</a>
+                  <a href="../astra-wing/privacy.html">Privacy Policy</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="shot-strip-wrap">
+              <div class="shot-strip-head">
+                <span class="shot-strip-label">Gameplay Screenshots · Click to enlarge</span>
+                <span class="shot-strip-label">6 Captures</span>
+              </div>
+              <div class="shot-strip">
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="Hangar &amp; Pilot Command">
+                  <img src="astra-wing/shots/en/01_home.jpg" alt="Astra Wing hangar and home screen" loading="lazy">
+                  <span class="shot-thumb-cap">Hangar Command</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="High-Speed Bullet-Hell Combat">
+                  <img src="astra-wing/shots/en/02_combat.jpg" alt="Astra Wing bullet-hell combat" loading="lazy">
+                  <span class="shot-thumb-cap">Aerial Combat</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="Mid-Battle Fighter Evolution">
+                  <img src="astra-wing/shots/en/03_evolve.jpg" alt="Astra Wing mid-battle evolution" loading="lazy">
+                  <span class="shot-thumb-cap">Fighter Evolution</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="16 Multi-Phase Boss Encounters">
+                  <img src="astra-wing/shots/en/04_boss.jpg" alt="Astra Wing boss encounter" loading="lazy">
+                  <span class="shot-thumb-cap">Boss Fight</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="Black-Hole Singularity Ultimate">
+                  <img src="astra-wing/shots/en/05_blackhole.jpg" alt="Astra Wing black hole ultimate" loading="lazy">
+                  <span class="shot-thumb-cap">Black-Hole Ultimate</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="astra-wing" data-game="Astra Wing" data-caption="Chrono-Field Tactical Slowdown">
+                  <img src="astra-wing/shots/en/06_chrono.jpg" alt="Astra Wing chrono ultimate" loading="lazy">
+                  <span class="shot-thumb-cap">Chrono Field</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== 2. ECHOES OF EVIDENCE ========== -->
+          <article class="release-card" id="game-echoes">
+            <div class="release-top">
+              <div>
+                <a class="trailer-card" href="https://www.youtube.com/watch?v=AMJuIiTKYPU" target="_blank" rel="noopener noreferrer" aria-label="Watch Echoes of Evidence Official Trailer on YouTube">
+                  <img src="../echoes-of-evidence/img/key-art.jpg" alt="Echoes of Evidence — Official Trailer thumbnail">
+                  <span class="play-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                  <div class="trailer-bar">
+                    <span class="trailer-label">Echoes of Evidence — Official Trailer</span>
+                    <span class="trailer-dur">0:27 · YouTube</span>
+                  </div>
+                </a>
+              </div>
+
+              <div>
+                <div class="game-head">
+                  <img class="game-icon" src="../echoes-of-evidence/img/icon-192.png" alt="Echoes of Evidence app icon" width="68" height="68">
+                  <div>
+                    <div class="status-row">
+                      <span class="badge badge-live">Out Now</span>
+                      <span class="platform-chip">iOS &amp; Android</span>
+                    </div>
+                    <h3 class="game-title">Echoes of Evidence</h3>
+                    <div class="game-subtitle">Noir Timeline-Deduction Mystery</div>
+                  </div>
+                </div>
+
+                <p class="game-desc">
+                  Step into a rain-soaked detective's study. Examine receipts, witness transcripts, and forensic clues, pin events onto the case timeline, and catch the single testimony that cannot be true. Nine handcrafted noir mysteries in 15 languages — zero timers, zero guesswork.
+                </p>
+
+                <div class="feature-chips">
+                  <span class="chip">9 Handcrafted Cases</span>
+                  <span class="chip">Timeline Deduction</span>
+                  <span class="chip">Pure Logic · No Timers</span>
+                  <span class="chip">15 Languages</span>
+                </div>
+
+                <div class="action-row">
+                  <a class="btn btn-primary" href="https://apps.apple.com/app/echoes-of-evidence/id6843843603" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.3-1.3-3.1-2.5C4.5 17 3.2 12.6 5 9.6c.9-1.5 2.5-2.5 4.2-2.5 1.3 0 2.5.9 3.3.9.8 0 2.2-1.1 3.8-.9.6 0 2.5.3 3.7 2-3.2 1.9-2.7 6.2.5 7.4-.5 1.1-1.1 2.2-1.8 3zM15.4 5.3c.7-.9 1.2-2 1-3.3-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.2 1.2.1 2.4-.5 3.1-1.4z"/></svg>
+                    App Store
+                  </a>
+                  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.tacq.echoes" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l9.4-9.7L3.6 2.3zm10.6 8.5 3.1-3.1-11-6.2 7.9 9.3zm0 2.4-7.9 9.3 11-6.2-3.1-3.1zm4.4-4.2-2.7 2.8 2.7 2.8 2.9-1.6a1.4 1.4 0 0 0 0-2.4l-2.9-1.6z"/></svg>
+                    Google Play
+                  </a>
+                  <a class="btn btn-yt" href="https://www.youtube.com/watch?v=AMJuIiTKYPU" target="_blank" rel="noopener noreferrer">
+                    ▶ Watch Trailer
+                  </a>
+                </div>
+
+                <div class="meta-links">
+                  <a href="../echoes-of-evidence/">Game Page &amp; Cases →</a>
+                  <a href="../echoes-of-evidence/privacy.html">Privacy Policy</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="shot-strip-wrap">
+              <div class="shot-strip-head">
+                <span class="shot-strip-label">Gameplay Screenshots · Click to enlarge</span>
+                <span class="shot-strip-label">6 Captures</span>
+              </div>
+              <div class="shot-strip">
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Case Dossier &amp; Chapter Select">
+                  <img src="../echoes-of-evidence/img/shot-1.jpg" alt="Echoes of Evidence screenshot 1" loading="lazy">
+                  <span class="shot-thumb-cap">Case Dossier</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Evidence Inspection Board">
+                  <img src="../echoes-of-evidence/img/shot-2.jpg" alt="Echoes of Evidence screenshot 2" loading="lazy">
+                  <span class="shot-thumb-cap">Evidence Board</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Rebuilding the Timeline">
+                  <img src="../echoes-of-evidence/img/shot-3.jpg" alt="Echoes of Evidence screenshot 3" loading="lazy">
+                  <span class="shot-thumb-cap">Timeline Builder</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Cross-Checking Witness Alibis">
+                  <img src="../echoes-of-evidence/img/shot-4.jpg" alt="Echoes of Evidence screenshot 4" loading="lazy">
+                  <span class="shot-thumb-cap">Alibi Check</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Exposing the Contradiction">
+                  <img src="../echoes-of-evidence/img/shot-5.jpg" alt="Echoes of Evidence screenshot 5" loading="lazy">
+                  <span class="shot-thumb-cap">Spot the Lie</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="echoes" data-game="Echoes of Evidence" data-caption="Case Closed Verdict">
+                  <img src="../echoes-of-evidence/img/shot-6.jpg" alt="Echoes of Evidence screenshot 6" loading="lazy">
+                  <span class="shot-thumb-cap">Case Verdict</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== 3. COSMIC MERGE: PLANET DROP ========== -->
+          <article class="release-card" id="game-cosmic-merge">
+            <div class="release-top">
+              <div>
+                <a class="trailer-card" href="https://www.youtube.com/watch?v=-u7lgMq_jSo" target="_blank" rel="noopener noreferrer" aria-label="Watch Cosmic Merge: Planet Drop Official Trailer on YouTube">
+                  <img src="img/cosmic-merge/key-art.jpg" alt="Cosmic Merge: Planet Drop — Official Trailer thumbnail">
+                  <span class="play-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                  <div class="trailer-bar">
+                    <span class="trailer-label">Cosmic Merge: Planet Drop — Trailer</span>
+                    <span class="trailer-dur">0:31 · YouTube</span>
+                  </div>
+                </a>
+              </div>
+
+              <div>
+                <div class="game-head">
+                  <img class="game-icon" src="img/cosmic-merge/icon.png" alt="Cosmic Merge: Planet Drop app icon" width="68" height="68">
+                  <div>
+                    <div class="status-row">
+                      <span class="badge badge-live">Out Now</span>
+                      <span class="platform-chip">iOS &amp; Android</span>
+                    </div>
+                    <h3 class="game-title">Cosmic Merge: Planet Drop</h3>
+                    <div class="game-subtitle">Cozy Space Physics Merge Puzzle</div>
+                  </div>
+                </div>
+
+                <p class="game-desc">
+                  Drop adorable planets into a starry jar and fuse matching pairs across 11 cosmic tiers — from tiny Moonlets all the way to radiant Supernovas. Trigger chain combos, gravity wells, and tactile bounce physics with zero time pressure and instant offline play.
+                </p>
+
+                <div class="feature-chips">
+                  <span class="chip">11 Planet Tiers</span>
+                  <span class="chip">Gravity Wells &amp; Combos</span>
+                  <span class="chip">Relaxing Physics</span>
+                  <span class="chip">15 Languages</span>
+                </div>
+
+                <div class="action-row">
+                  <a class="btn btn-primary" href="https://apps.apple.com/app/cosmic-merge-planet-drop/id6839303208" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.3-1.3-3.1-2.5C4.5 17 3.2 12.6 5 9.6c.9-1.5 2.5-2.5 4.2-2.5 1.3 0 2.5.9 3.3.9.8 0 2.2-1.1 3.8-.9.6 0 2.5.3 3.7 2-3.2 1.9-2.7 6.2.5 7.4-.5 1.1-1.1 2.2-1.8 3zM15.4 5.3c.7-.9 1.2-2 1-3.3-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.2 1.2.1 2.4-.5 3.1-1.4z"/></svg>
+                    App Store
+                  </a>
+                  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.tacq.cosmicmerge" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l9.4-9.7L3.6 2.3zm10.6 8.5 3.1-3.1-11-6.2 7.9 9.3zm0 2.4-7.9 9.3 11-6.2-3.1-3.1zm4.4-4.2-2.7 2.8 2.7 2.8 2.9-1.6a1.4 1.4 0 0 0 0-2.4l-2.9-1.6z"/></svg>
+                    Google Play
+                  </a>
+                  <a class="btn btn-yt" href="https://www.youtube.com/watch?v=-u7lgMq_jSo" target="_blank" rel="noopener noreferrer">
+                    ▶ Watch Trailer
+                  </a>
+                </div>
+
+                <div class="meta-links">
+                  <a href="../cosmic-merge/">Game Page &amp; FAQ →</a>
+                  <a href="../cosmic-merge/privacy.html">Privacy Policy</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="shot-strip-wrap">
+              <div class="shot-strip-head">
+                <span class="shot-strip-label">Gameplay Screenshots · Click to enlarge</span>
+                <span class="shot-strip-label">5 Captures</span>
+              </div>
+              <div class="shot-strip">
+                <button type="button" class="shot-thumb" data-gallery="cosmic-merge" data-game="Cosmic Merge: Planet Drop" data-caption="Starlit Home Screen">
+                  <img src="img/cosmic-merge/shot-1.jpg" alt="Cosmic Merge home screen" loading="lazy">
+                  <span class="shot-thumb-cap">Home Screen</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="cosmic-merge" data-game="Cosmic Merge: Planet Drop" data-caption="Planet Drop Physics Gameplay">
+                  <img src="img/cosmic-merge/shot-2.jpg" alt="Cosmic Merge planet drop gameplay" loading="lazy">
+                  <span class="shot-thumb-cap">Planet Drop</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="cosmic-merge" data-game="Cosmic Merge: Planet Drop" data-caption="Gravity Well Power-Up">
+                  <img src="img/cosmic-merge/shot-3.jpg" alt="Cosmic Merge gravity well" loading="lazy">
+                  <span class="shot-thumb-cap">Gravity Well</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="cosmic-merge" data-game="Cosmic Merge: Planet Drop" data-caption="Chain Combo Big Merge">
+                  <img src="img/cosmic-merge/shot-4.jpg" alt="Cosmic Merge big merge combo" loading="lazy">
+                  <span class="shot-thumb-cap">Big Merge</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="cosmic-merge" data-game="Cosmic Merge: Planet Drop" data-caption="New High Score Celebration">
+                  <img src="img/cosmic-merge/shot-5.jpg" alt="Cosmic Merge new best score" loading="lazy">
+                  <span class="shot-thumb-cap">New Best</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== 4. POCKET ARCADE ========== -->
+          <article class="release-card" id="game-pocket-arcade">
+            <div class="release-top">
+              <div>
+                <a class="trailer-card" href="https://www.youtube.com/shorts/iMhf60x-xws" target="_blank" rel="noopener noreferrer" aria-label="Watch Pocket Arcade Official Gameplay Trailer on YouTube">
+                  <img src="img/pocket-arcade/key-art.jpg" alt="Pocket Arcade — Official Gameplay Trailer thumbnail">
+                  <span class="play-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                  <div class="trailer-bar">
+                    <span class="trailer-label">Pocket Arcade — Official Gameplay Trailer</span>
+                    <span class="trailer-dur">SHORT · YouTube</span>
+                  </div>
+                </a>
+              </div>
+
+              <div>
+                <div class="game-head">
+                  <img class="game-icon" src="img/pocket-arcade/icon.png" alt="Pocket Arcade app icon" width="68" height="68">
+                  <div>
+                    <div class="status-row">
+                      <span class="badge badge-live">Out Now</span>
+                      <span class="platform-chip">iOS &amp; Android</span>
+                    </div>
+                    <h3 class="game-title">Pocket Arcade: 4 Mini Games</h3>
+                    <div class="game-subtitle">4-in-1 Casual Arcade &amp; Puzzle Collection</div>
+                  </div>
+                </div>
+
+                <p class="game-desc">
+                  Four original pick-up-and-play arcade hits packed into one lightweight app: <strong>Cosmic Merge</strong>, <strong>Gem Blocks</strong>, <strong>Sky Stack</strong>, and <strong>Pin Spin</strong>. Compete on global leaderboards, unlock daily challenges, and switch games in a tap — offline or online.
+                </p>
+
+                <div class="feature-chips">
+                  <span class="chip">4 Games in 1 App</span>
+                  <span class="chip">Global Leaderboards</span>
+                  <span class="chip">Quick 60s Sessions</span>
+                  <span class="chip">Bug Bounty VIP</span>
+                </div>
+
+                <div class="action-row">
+                  <a class="btn btn-primary" href="https://apps.apple.com/app/pocket-arcade-4-mini-games/id6833583547" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.7 19.5c-.8 1.2-1.7 2.4-3 2.4-1.3 0-1.7-.8-3.2-.8-1.5 0-2 .8-3.2.8-1.3 0-2.3-1.3-3.1-2.5C4.5 17 3.2 12.6 5 9.6c.9-1.5 2.5-2.5 4.2-2.5 1.3 0 2.5.9 3.3.9.8 0 2.2-1.1 3.8-.9.6 0 2.5.3 3.7 2-3.2 1.9-2.7 6.2.5 7.4-.5 1.1-1.1 2.2-1.8 3zM15.4 5.3c.7-.9 1.2-2 1-3.3-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.2 1.2.1 2.4-.5 3.1-1.4z"/></svg>
+                    App Store
+                  </a>
+                  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.tacq.pocketarcade" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l9.4-9.7L3.6 2.3zm10.6 8.5 3.1-3.1-11-6.2 7.9 9.3zm0 2.4-7.9 9.3 11-6.2-3.1-3.1zm4.4-4.2-2.7 2.8 2.7 2.8 2.9-1.6a1.4 1.4 0 0 0 0-2.4l-2.9-1.6z"/></svg>
+                    Google Play
+                  </a>
+                  <a class="btn btn-yt" href="https://www.youtube.com/shorts/iMhf60x-xws" target="_blank" rel="noopener noreferrer">
+                    ▶ Watch Trailer
+                  </a>
+                </div>
+
+                <div class="meta-links">
+                  <a href="../pocket-arcade/">Support &amp; Bug Bounty →</a>
+                  <a href="../pocket-arcade/privacy.html">Privacy Policy</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="shot-strip-wrap">
+              <div class="shot-strip-head">
+                <span class="shot-strip-label">Gameplay Screenshots · Click to enlarge</span>
+                <span class="shot-strip-label">6 Captures</span>
+              </div>
+              <div class="shot-strip">
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="4-in-1 Arcade Home Hub">
+                  <img src="img/pocket-arcade/shot-1.jpg" alt="Pocket Arcade home hub" loading="lazy">
+                  <span class="shot-thumb-cap">Home Hub</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="Mini-Game 1: Cosmic Merge">
+                  <img src="img/pocket-arcade/shot-2.jpg" alt="Pocket Arcade Cosmic Merge" loading="lazy">
+                  <span class="shot-thumb-cap">Cosmic Merge</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="Mini-Game 2: Gem Blocks">
+                  <img src="img/pocket-arcade/shot-3.jpg" alt="Pocket Arcade Gem Blocks" loading="lazy">
+                  <span class="shot-thumb-cap">Gem Blocks</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="Mini-Game 3: Sky Stack">
+                  <img src="img/pocket-arcade/shot-4.jpg" alt="Pocket Arcade Sky Stack" loading="lazy">
+                  <span class="shot-thumb-cap">Sky Stack</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="Mini-Game 4: Pin Spin">
+                  <img src="img/pocket-arcade/shot-5.jpg" alt="Pocket Arcade Pin Spin" loading="lazy">
+                  <span class="shot-thumb-cap">Pin Spin</span>
+                </button>
+                <button type="button" class="shot-thumb" data-gallery="pocket-arcade" data-game="Pocket Arcade" data-caption="Global Leaderboards &amp; Rankings">
+                  <img src="img/pocket-arcade/shot-6.jpg" alt="Pocket Arcade global leaderboards" loading="lazy">
+                  <span class="shot-thumb-cap">Leaderboards</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 2: OFFICIAL TRAILERS REEL ============ -->
+    <section class="catalog-section" id="trailers">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-eyebrow">// YouTube Showcase</p>
+            <h2>Official Trailers &amp; Gameplay</h2>
+            <p class="sec-sub">Watch 4K trailers and gameplay reels directly on our official YouTube channel.</p>
+          </div>
+          <a class="btn btn-yt" href="https://www.youtube.com/@renlongzhang7909" target="_blank" rel="noopener noreferrer">
+            Visit YouTube Channel →
+          </a>
+        </div>
+
+        <div class="reel-grid">
+          <a class="reel-card" href="https://www.youtube.com/watch?v=D1vKwoDckPQ" target="_blank" rel="noopener noreferrer">
+            <div class="reel-thumb">
+              <img src="astra-wing/trailer-poster-en.jpg" alt="Astra Wing Official 4K Trailer" loading="lazy">
+              <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="reel-time">1:00 · 4K</span>
+            </div>
+            <div class="reel-body">
+              <span class="reel-game">Astra Wing</span>
+              <span class="reel-title">Official Gameplay Trailer (4K) · Mid-Battle Evolution</span>
+            </div>
+          </a>
+
+          <a class="reel-card" href="https://www.youtube.com/watch?v=AMJuIiTKYPU" target="_blank" rel="noopener noreferrer">
+            <div class="reel-thumb">
+              <img src="../echoes-of-evidence/img/key-art.jpg" alt="Echoes of Evidence Trailer" loading="lazy">
+              <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="reel-time">0:27</span>
+            </div>
+            <div class="reel-body">
+              <span class="reel-game">Echoes of Evidence</span>
+              <span class="reel-title">Official Launch Trailer · Noir Timeline Deduction</span>
+            </div>
+          </a>
+
+          <a class="reel-card" href="https://www.youtube.com/watch?v=-u7lgMq_jSo" target="_blank" rel="noopener noreferrer">
+            <div class="reel-thumb">
+              <img src="img/cosmic-merge/key-art.jpg" alt="Cosmic Merge: Planet Drop Trailer" loading="lazy">
+              <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="reel-time">0:31</span>
+            </div>
+            <div class="reel-body">
+              <span class="reel-game">Cosmic Merge</span>
+              <span class="reel-title">Planet Drop Official Trailer · 11 Cosmic Tiers</span>
+            </div>
+          </a>
+
+          <a class="reel-card" href="https://www.youtube.com/shorts/iMhf60x-xws" target="_blank" rel="noopener noreferrer">
+            <div class="reel-thumb">
+              <img src="img/pocket-arcade/key-art.jpg" alt="Pocket Arcade Official Trailer" loading="lazy">
+              <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="reel-time">SHORT</span>
+            </div>
+            <div class="reel-body">
+              <span class="reel-game">Pocket Arcade</span>
+              <span class="reel-title">Official Gameplay Trailer · 4 Mini-Games in 1</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 3: UPCOMING SLATE (IN DEVELOPMENT) ============ -->
+    <section class="catalog-section" id="in-development">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-eyebrow">// Upcoming Slate</p>
+            <h2>Coming Soon &amp; In Development</h2>
+            <p class="sec-sub">Six original worlds currently in review, beta, or active production across action roguelite, cozy puzzle, crowd runner, wuxia parry-action, and tower defense.</p>
+          </div>
+        </div>
+
+        <div class="slate-grid">
+          <!-- 1. Aegis Core: Mech Arena -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="img/aegis-core/key-art.jpg" alt="Aegis Core: Mech Arena key art featuring Vanguard, Striker, and Nova mechs" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-soon">Coming Soon</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="img/aegis-core/icon.png" alt="Aegis Core icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>Aegis Core: Mech Arena</h3>
+                  <div class="slate-genre">Sci-Fi Mech Arena Roguelite · iOS &amp; Android</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                Pilot 6 bespoke battle mechs with custom armor kits, weapon pods, and painted ultimates — from Orbital Beams and Black Holes to autonomous Mirror Legions — across 6 distinct combat arenas and global leaderboards.
+              </p>
+              <div class="slate-shots" aria-label="Aegis Core preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="aegis-core" data-game="Aegis Core: Mech Arena" data-caption="Mech Hangar &amp; Loadout">
+                  <img src="img/aegis-core/shot-1.jpg" alt="Aegis Core hangar" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="aegis-core" data-game="Aegis Core: Mech Arena" data-caption="Orbital Station Arena Combat">
+                  <img src="img/aegis-core/shot-2.jpg" alt="Aegis Core orbital combat" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="aegis-core" data-game="Aegis Core: Mech Arena" data-caption="Orbital Beam Ultimate Strike">
+                  <img src="img/aegis-core/shot-3.jpg" alt="Aegis Core orbital beam ultimate" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <span class="platform-chip">com.tacq.aegiscore</span>
+                <span class="platform-chip">15 Languages</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. The Lost & Found Lab -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="../lost-found-lab/img/key-art.jpg" alt="The Lost &amp; Found Lab key art" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-soon">Coming Soon</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="../lost-found-lab/img/icon-192.png" alt="The Lost &amp; Found Lab icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>The Lost &amp; Found Lab</h3>
+                  <div class="slate-genre">Cozy Clue-Sorting Puzzle · iOS &amp; Android</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                Inspect, flip, clean, repair, and power up curious lost keepsakes on your workbench, uncover hidden markings, and reunite every item with its rightful owner across 18 heartwarming cases.
+              </p>
+              <div class="slate-shots" aria-label="The Lost &amp; Found Lab preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="lost-found-lab" data-game="The Lost &amp; Found Lab" data-caption="Cozy Workbench Inspection">
+                  <img src="../lost-found-lab/img/shot-1.jpg" alt="Lost and Found Lab screenshot 1" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="lost-found-lab" data-game="The Lost &amp; Found Lab" data-caption="Clean, Flip &amp; Repair Tools">
+                  <img src="../lost-found-lab/img/shot-2.jpg" alt="Lost and Found Lab screenshot 2" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="lost-found-lab" data-game="The Lost &amp; Found Lab" data-caption="Return Keepsakes to Owners">
+                  <img src="../lost-found-lab/img/shot-3.jpg" alt="Lost and Found Lab screenshot 3" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <a href="../lost-found-lab/">Game Page →</a>
+                <a class="muted-link" href="../lost-found-lab/privacy.html">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Mochi Parade -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="../mochi-parade/img/key-art.jpg" alt="Mochi Parade key art" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-soon">Coming Soon</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="../mochi-parade/img/icon-192.png" alt="Mochi Parade icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>Mochi Parade</h3>
+                  <div class="slate-genre">Cute Endless Crowd Runner · iOS &amp; Android</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                Steer a bouncy squad of mochi down pastel dessert avenues, multiply your crowd through combo gates, snack on power foods, outmaneuver 20 quirky bosses, and dress up your parade leader.
+              </p>
+              <div class="slate-shots" aria-label="Mochi Parade preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="mochi-parade" data-game="Mochi Parade" data-caption="Bouncy Crowd Runner Gameplay">
+                  <img src="../mochi-parade/img/shot-1.jpg" alt="Mochi Parade screenshot 1" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="mochi-parade" data-game="Mochi Parade" data-caption="Multiplier Gates &amp; Power Foods">
+                  <img src="../mochi-parade/img/shot-2.jpg" alt="Mochi Parade screenshot 2" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="mochi-parade" data-game="Mochi Parade" data-caption="Quirky Boss Encounters">
+                  <img src="../mochi-parade/img/shot-3.jpg" alt="Mochi Parade screenshot 3" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <a href="../mochi-parade/">Game Page →</a>
+                <a class="muted-link" href="../mochi-parade/privacy.html">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. GreenGrid: Living City -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="../eco-city/img/key-art.jpg" alt="GreenGrid: Living City key art" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-soon">Coming Soon</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="../eco-city/img/icon-192.png" alt="GreenGrid: Living City icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>GreenGrid: Living City</h3>
+                  <div class="slate-genre">Relaxing Eco City-Balancing Sim · iOS &amp; Android</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                Build a self-sustaining archipelago powered by renewables, closed-loop recycling, and green corridors. Complete 24 city-balancing goals across two acts with tech research and calm offline progress.
+              </p>
+              <div class="slate-shots" aria-label="GreenGrid preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="eco-city" data-game="GreenGrid: Living City" data-caption="Eco Island Layout">
+                  <img src="../eco-city/img/shot-1.jpg" alt="GreenGrid screenshot 1" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="eco-city" data-game="GreenGrid: Living City" data-caption="Clean Power &amp; Recycling">
+                  <img src="../eco-city/img/shot-2.jpg" alt="GreenGrid screenshot 2" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="eco-city" data-game="GreenGrid: Living City" data-caption="Research &amp; City Goals">
+                  <img src="../eco-city/img/shot-3.jpg" alt="GreenGrid screenshot 3" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <a href="../eco-city/">Game Page →</a>
+                <a class="muted-link" href="../eco-city/privacy.html">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Swordsong (鸣剑行) -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="img/swordsong/key-art.jpg" alt="Swordsong wuxia sword action key art" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-dev">In Development</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="img/swordsong/icon.png" alt="Swordsong icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>Swordsong · 鸣剑行</h3>
+                  <div class="slate-genre">Wuxia Parry &amp; Posture Action · Landscape</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                High-precision wuxia sword-dueling built on rhythmic parries, Guard Qi breaks, Sword Song ripostes, and Soulsever finishers across an interconnected ink-and-ember frontier.
+              </p>
+              <div class="slate-shots" aria-label="Swordsong preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="swordsong" data-game="Swordsong (鸣剑行)" data-caption="Flawless Parry Clash">
+                  <img src="img/swordsong/shot-1.jpg" alt="Swordsong flawless parry" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="swordsong" data-game="Swordsong (鸣剑行)" data-caption="Burning Village Duel">
+                  <img src="img/swordsong/shot-2.jpg" alt="Swordsong village combat" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="swordsong" data-game="Swordsong (鸣剑行)" data-caption="Blood Puppet Sect Encounter">
+                  <img src="img/swordsong/shot-3.jpg" alt="Swordsong bronze mask enemy" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <span class="platform-chip">com.tacq.ashenbell</span>
+                <a class="muted-link" href="../ashen-bell/privacy.html">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Lumi Keepers -->
+          <article class="slate-card">
+            <div class="slate-art">
+              <img src="img/lumi-keepers/key-art.jpg" alt="Lumi Keepers dual-style tower defense gameplay" loading="lazy">
+              <div class="slate-art-badges">
+                <span class="badge badge-dev">In Development</span>
+              </div>
+            </div>
+            <div class="slate-body">
+              <div class="slate-title-row">
+                <img class="slate-icon" src="img/lumi-keepers/icon.png" alt="Lumi Keepers icon" width="46" height="46" loading="lazy">
+                <div>
+                  <h3>Lumi Keepers</h3>
+                  <div class="slate-genre">Dual-Style Tower Defense · iOS &amp; Android</div>
+                </div>
+              </div>
+              <p class="slate-desc">
+                Defend the starlight guardian across two switchable visual themes — enchanted botanical <strong>Bloom</strong> and neon sci-fi <strong>Nova</strong> — with strategic tower synergies, active powers, bosses, and endless waves.
+              </p>
+              <div class="slate-shots" aria-label="Lumi Keepers preview screenshots">
+                <button type="button" class="slate-shot-btn" data-gallery="lumi-keepers" data-game="Lumi Keepers" data-caption="Bloom Theme — Botanical Tower Defense">
+                  <img src="img/lumi-keepers/shot-1.jpg" alt="Lumi Keepers Bloom theme" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="lumi-keepers" data-game="Lumi Keepers" data-caption="Nova Theme — Sci-Fi Turret Grid">
+                  <img src="img/lumi-keepers/shot-2.jpg" alt="Lumi Keepers Nova theme" loading="lazy">
+                </button>
+                <button type="button" class="slate-shot-btn" data-gallery="lumi-keepers" data-game="Lumi Keepers" data-caption="Camp &amp; Theme Switcher">
+                  <img src="img/lumi-keepers/shot-3.jpg" alt="Lumi Keepers home screen" loading="lazy">
+                </button>
+              </div>
+              <div class="slate-foot">
+                <span class="platform-chip">com.tacq.lumikeepers</span>
+                <span class="platform-chip">Bloom &amp; Nova Modes</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 4: STUDIO PILLARS ============ -->
+    <section class="catalog-section" id="studio">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-eyebrow">// Studio Philosophy</p>
+            <h2>Built for Players First</h2>
+          </div>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">✈</span>
+            <h3>Offline-Ready by Design</h3>
+            <p>No mandatory sign-ins, no always-online DRM, and saves stored directly on your device so every game launches fast anywhere.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <h3>Handcrafted Polish &amp; Fair Play</h3>
+            <p>Original gameplay mechanics, tactile combat and physics feel, and player-friendly progression with optional cosmetics or ad-free unlocks.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">◎</span>
+            <h3>Global Reach in 15 Languages</h3>
+            <p>Full localization across English, Chinese, Japanese, Korean, Spanish, French, German, Portuguese, Russian, Thai, Vietnamese, Indonesian, Italian, and Turkish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ STUDIO FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="studio-brand" href="#top">
+            <span class="studio-mark" aria-hidden="true">TQ</span>
+            <span>TACQ <em>GAMES</em></span>
+          </a>
+          <p>Independent mobile game studio creating original action, puzzle, mystery, and strategy games for iOS and Android.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Released Titles</h4>
+          <ul class="footer-links">
+            <li><a href="astra-wing.html">Astra Wing (星翼战姬)</a></li>
+            <li><a href="../echoes-of-evidence/">Echoes of Evidence</a></li>
+            <li><a href="../cosmic-merge/">Cosmic Merge: Planet Drop</a></li>
+            <li><a href="../pocket-arcade/">Pocket Arcade: 4 Mini Games</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Channels &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.youtube.com/@renlongzhang7909" target="_blank" rel="noopener noreferrer">Official YouTube Channel</a></li>
+            <li><a href="../pocket-arcade/">Support &amp; Bug Bounty</a></li>
+            <li><a href="../contact.html">Press &amp; Contact</a></li>
+            <li><a href="../index.html">Renlong Zhang · Main Site</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> TACQ Games · Renlong Zhang</span>
+        <span>
+          Privacy:
+          <a href="../astra-wing/privacy.html">Astra Wing</a> ·
+          <a href="../echoes-of-evidence/privacy.html">Echoes</a> ·
+          <a href="../cosmic-merge/privacy.html">Cosmic Merge</a> ·
+          <a href="../pocket-arcade/privacy.html">Pocket Arcade</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SCREENSHOT LIGHTBOX MODAL ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-game" hidden>
+    <div class="lb-bar">
+      <div class="lb-meta">
+        <span class="lb-game" id="lb-game"></span>
+        <span class="lb-caption" id="lb-caption"></span>
+        <span class="lb-count" id="lb-count"></span>
+      </div>
+      <button type="button" class="lb-close" id="lb-close" aria-label="Close screenshot viewer">×</button>
+    </div>
+    <div class="lb-stage">
+      <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous screenshot">‹</button>
+      <img class="lb-img" id="lb-img" alt="">
+      <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next screenshot">›</button>
+    </div>
+  </div>
+
+  <script src="games.js"></script>
+</body>
+</html>
