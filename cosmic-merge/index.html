@@ -11,9 +11,10 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'none'; style-src 'self' 'nonce-cm-support-20261119'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Cosmic Merge: Planet Drop (com.tacq.cosmicmerge) — Official Support, FAQ and Privacy Policy.">
+  <meta name="description" content="Cosmic Merge: Planet Drop — free relaxing space planet-merging puzzle for iPhone and Android (App Store and Google Play). Official Support, FAQ and Privacy Policy.">
   <meta name="theme-color" content="#080c17">
-  <title>Cosmic Merge: Planet Drop · Support</title>
+  <meta name="apple-itunes-app" content="app-id=6839303208">
+  <title>Cosmic Merge: Planet Drop · iOS &amp; Android · Support</title>
   <style nonce="cm-support-20261119">
     :root {
       --bg: #080c17;
@@ -397,6 +398,21 @@
         width: 100%;
       }
     }
+
+    /* store buttons + share */
+    .store-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    .store-btn { display: inline-flex; align-items: center; gap: 0.7rem; min-height: 56px; padding: 0.55rem 1.15rem 0.55rem 0.95rem;
+      border-radius: 12px; background: #000; color: #fff; border: 1px solid rgba(255, 255, 255, 0.35); text-decoration: none; line-height: 1.1; }
+    .store-btn:hover, .store-btn:focus { border-color: var(--accent); color: #fff; }
+    .store-btn svg { width: 26px; height: 26px; flex: none; fill: currentColor; }
+    .store-btn span { display: flex; flex-direction: column; text-align: left; }
+    .store-btn small { font-size: 0.68rem; opacity: 0.85; }
+    .store-btn strong { font-size: 1.12rem; }
+    .share-row { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0.9rem 0 0; }
+    .share-row a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.45rem 0.9rem; border-radius: 999px;
+      background: var(--card-elevated); border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 0.9rem; }
+    .share-row a:hover, .share-row a:focus { border-color: var(--accent); }
+    @media (max-width: 520px) { .store-btn { width: 100%; justify-content: center; } }
   </style>
 </head>
 <body>
@@ -416,7 +432,7 @@
       <!-- APP OVERVIEW -->
       <section class="hero-card" aria-labelledby="app-title">
         <div class="badge-row">
-          <span class="badge">Android &amp; iOS · Godot 4.7</span>
+          <span class="badge">Out now · App Store &amp; Google Play</span>
           <span class="badge">com.tacq.cosmicmerge</span>
           <span class="badge gold">Free · 15 languages</span>
         </div>
@@ -443,6 +459,18 @@
             <p>Merge two of the biggest planets for a huge bonus.</p>
           </article>
         </div>
+
+        <div class="store-row">
+          <a class="store-btn" href="https://apps.apple.com/app/cosmic-merge-planet-drop/id6839303208" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17V3zM5 19h14v2H5z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.tacq.cosmicmerge" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17V3zM5 19h14v2H5z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+        </div>
+        <ul class="share-row" aria-label="Share Cosmic Merge: Planet Drop">
+          <li><a href="https://x.com/intent/post?text=Cosmic%20Merge%3A%20Planet%20Drop%20%E2%80%94%20a%20free%2C%20relaxing%20planet-merging%20space%20puzzle%20on%20iPhone%20%26%20Android.&amp;url=https%3A%2F%2Ftacq.github.io%2Fcosmic-merge%2F" rel="noopener">Share on X</a></li>
+          <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftacq.github.io%2Fcosmic-merge%2F" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/?text=Cosmic%20Merge%3A%20Planet%20Drop%20%E2%80%94%20a%20free%2C%20relaxing%20planet-merging%20space%20puzzle%20on%20iPhone%20%26%20Android.%20https%3A%2F%2Ftacq.github.io%2Fcosmic-merge%2F" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftacq.github.io%2Fcosmic-merge%2F" rel="noopener">LINE</a></li>
+          <li><a href="mailto:?subject=Try%20Cosmic%20Merge%3A%20Planet%20Drop&amp;body=Cosmic%20Merge%3A%20Planet%20Drop%20%E2%80%94%20a%20free%2C%20relaxing%20planet-merging%20space%20puzzle%20on%20iPhone%20%26%20Android.%20https%3A%2F%2Ftacq.github.io%2Fcosmic-merge%2F">Email</a></li>
+        </ul>
       </section>
 
       <!-- HOW TO PLAY -->
@@ -508,6 +536,8 @@
           <strong>Cosmic Merge</strong> respects your privacy: your best score, settings and your randomly generated local Player ID (<code>CM-XXXXXX</code>) are stored locally on your device. Read our full disclosures for Google AdMob (UMP consent / App Tracking Transparency), leaderboards and in-app purchases:
         </p>
         <ul>
+          <li><strong>App Store (iOS):</strong> <a href="https://apps.apple.com/app/cosmic-merge-planet-drop/id6839303208" rel="noopener">Download Cosmic Merge: Planet Drop on the App Store</a></li>
+          <li><strong>Google Play (Android):</strong> <a href="https://play.google.com/store/apps/details?id=com.tacq.cosmicmerge" rel="noopener">Get Cosmic Merge: Planet Drop on Google Play</a></li>
           <li><strong>Privacy Policy:</strong> <a href="/cosmic-merge/privacy.html">Cosmic Merge Privacy Policy (<code>/cosmic-merge/privacy.html</code>)</a></li>
           <li><strong>Support &amp; Privacy Email:</strong> <a href="mailto:zrl0420@gmail.com">zrl0420@gmail.com</a></li>
           <li><strong>AdMob Authorized Sellers (<code>app-ads.txt</code>):</strong> <a href="/app-ads.txt">/app-ads.txt</a></li>
