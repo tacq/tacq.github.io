@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Aegis Core: Mech Arena — 2.5D Sci-Fi Endless Mech Shooter | 神盾核心</title>
+  <meta name="description" content="Aegis Core: Mech Arena (神盾核心) is a 2.5D sci-fi endless arena mech shooter for iOS and Android. Pilot 6 custom battle mechs across 6 tactical sectors, unleash 5 universal ultimates, evolve 24+ tech cards, and climb global leaderboards in 15 languages.">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://tacq.github.io/games/aegis-core.html">
+  <link rel="icon" type="image/png" href="aegis-core/favicon-64.png">
+  <link rel="apple-touch-icon" href="aegis-core/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aegis Core: Mech Arena — 2.5D Sci-Fi Endless Mech Shooter">
+  <meta property="og:description" content="Pilot 6 bespoke battle mechs with weapon pods, custom liveries, 5 universal ultimates, and 7 weapon evolutions across 6 combat sectors. Free in 15 languages.">
+  <meta property="og:url" content="https://tacq.github.io/games/aegis-core.html">
+  <meta property="og:image" content="https://tacq.github.io/games/aegis-core/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="aegis-core/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳到正文">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Aegis Core home">
+        <img src="aegis-core/icon-192.png" alt="" width="38" height="38">
+        <span class="brand-word"><b>AEGIS</b> <i>CORE</i></span>
+      </a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#trailer" data-zh="预告片">Trailer</a>
+        <a href="#mechs" data-zh="机甲阵容">Mechs</a>
+        <a href="#ultimates" data-zh="战术大招">Ultimates</a>
+        <a href="#sectors" data-zh="六大战区">Sectors</a>
+        <a href="#enemies" data-zh="敌军与首领">Enemies</a>
+        <a href="#screens" data-zh="实机截图">Screens</a>
+        <a href="#faq" data-zh="常见问题">FAQ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="lang-btn" type="button" id="lang-toggle" aria-label="Switch language">中文</button>
+        <a class="btn btn-deploy btn-sm" href="#download" data-zh="▶ 立即出击">▶ Deploy</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: COMMAND DECK -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div>
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span><span data-zh="2.5D 科幻无尽机甲竞技场 · iOS &amp; ANDROID">2.5D Sci-Fi Endless Mech Arena · iOS &amp; Android</span></p>
+          <h1 class="hero-wordmark"><span class="w-aegis">AEGIS</span> <span class="w-core">CORE</span></h1>
+          <div class="hero-subbar" data-zh="神盾核心 · 无尽机甲竞技场">ENDLESS MECH ARENA</div>
+          <p class="tagline" data-zh="六大专属机甲、双槽战术大招、七大超武进化——在机械狂潮中杀出重围。">Six custom battle mechs. Dual-slot orbital ultimates. Endless roguelite firestorms.</p>
+          <p class="lede" data-zh="横屏双摇杆激战 2.5D 科幻战场：每台机甲拥有独立武器挂舱、三阶专属涂装、双重攻击特效与专属超载技能。在六大高能战区中组合 24 张科技卡与 7 大超武进化，正面迎战钢铁无畏舰与虚空领主。">
+            Command six tiered mechs across six 2.5D combat sectors. Customize every chassis with dedicated hover weapon pods, liveries, and attack procs, equip two universal tactical ultimates, and forge 7 weapon evolutions against escalating swarms and colossal bosses.
+          </p>
+          <div class="cta-row" id="download">
+            <a class="btn btn-store" href="https://apps.apple.com/app/id6846889242" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small data-zh="前往下载">Download on the <span class="store-badge-note">iOS</span></small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.aegiscore" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small data-zh="前往下载">Get it on <span class="store-badge-note">Android</span></small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+            <a class="btn btn-deploy" href="#trailer" data-zh="▶ 观看实机预告">▶ Watch Trailer</a>
+          </div>
+          <ul class="chips" aria-label="Highlights">
+            <li data-zh="6 台独立阶位机甲">6 Tiered Battle Mechs</li>
+            <li data-zh="6 大战区 · 专属战场词缀">6 Combat Sectors</li>
+            <li data-zh="Game Center &amp; Play 全球榜">Global Leaderboards</li>
+            <li data-zh="15 种语言 · 离线畅玩">15 Languages · Offline</li>
+          </ul>
+        </div>
+
+        <!-- INTERACTIVE COMMAND DECK MECH SELECTOR -->
+        <aside class="deck-stage" aria-label="Interactive Command Deck mech selector">
+          <div class="deck-head">
+            <div class="deck-unit-id">
+              <span class="deck-num" id="deck-num">06</span>
+              <div class="deck-name-block">
+                <h2 id="deck-name">NOVA-OMEGA</h2>
+                <div class="deck-role" id="deck-role">ACX-06 · Orbital Apex</div>
+              </div>
+            </div>
+            <span class="deck-tier-badge" id="deck-tier">★★★★★★ MYTHIC</span>
+          </div>
+
+          <div class="deck-viewport">
+            <span class="deck-watermark" id="deck-watermark" aria-hidden="true">06</span>
+            <div class="deck-beam" aria-hidden="true"></div>
+            <div class="holo-rings" aria-hidden="true"></div>
+            <button class="deck-arrow deck-prev" type="button" id="deck-prev" aria-label="Previous mech">&lsaquo;</button>
+            <img class="deck-mech-img" id="deck-mech-img" src="aegis-core/mech-nova.png" alt="NOVA-OMEGA winged orbital apex battle mech" width="320" height="320">
+            <button class="deck-arrow deck-next" type="button" id="deck-next" aria-label="Next mech">&rsaquo;</button>
+          </div>
+
+          <div class="deck-telemetry">
+            <div class="deck-cp-box">
+              <small data-zh="⚡ 综合战力">⚡ POWER</small>
+              <strong id="deck-cp">CP 2,498</strong>
+            </div>
+            <div class="deck-bars">
+              <div class="tacho-item">
+                <div class="tacho-label"><span>HULL</span><b id="deck-hull">155</b></div>
+                <div class="tacho-track" id="track-hull">
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span>
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg"></span>
+                </div>
+              </div>
+              <div class="tacho-item">
+                <div class="tacho-label"><span>SPD</span><b id="deck-spd">5.8</b></div>
+                <div class="tacho-track" id="track-spd">
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span>
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg"></span>
+                </div>
+              </div>
+              <div class="tacho-item">
+                <div class="tacho-label"><span>DMG</span><b id="deck-dmg">30</b></div>
+                <div class="tacho-track" id="track-dmg">
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span>
+                  <span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg is-on"></span><span class="tacho-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="deck-loadout-row">
+            <div class="deck-mini-card">
+              <img id="deck-wpn-icon" src="aegis-core/wpn-beam.png" alt="" width="36" height="36">
+              <div>
+                <small data-zh="主武器">WEAPON</small>
+                <strong id="deck-wpn-name">Plasma Lance</strong>
+              </div>
+            </div>
+            <div class="deck-mini-card">
+              <img id="deck-skill-icon" src="aegis-core/skill-singularity.png" alt="" width="36" height="36">
+              <div>
+                <small data-zh="专属超载">OVERDRIVE</small>
+                <strong id="deck-skill-name">Singularity · 11.5s</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="deck-selector" role="group" aria-label="Select battle mech">
+            <button type="button" class="deck-tab" aria-pressed="false">01</button>
+            <button type="button" class="deck-tab" aria-pressed="false">02</button>
+            <button type="button" class="deck-tab" aria-pressed="false">03</button>
+            <button type="button" class="deck-tab" aria-pressed="false">04</button>
+            <button type="button" class="deck-tab" aria-pressed="false">05</button>
+            <button type="button" class="deck-tab is-active" aria-pressed="true">06</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- STATS TELEMETRY STRIP -->
+    <section class="stats" aria-label="At a glance">
+      <div class="wrap">
+        <div class="glass-panel stats-inner">
+          <div class="stat"><b>6</b><span data-zh="台阶位定制机甲">Tiered Battle Mechs</span></div>
+          <div class="stat"><b>6</b><span data-zh="大 2.5D 战术战区">2.5D Combat Sectors</span></div>
+          <div class="stat"><b>5</b><span data-zh="种双槽通用大招">Universal Ultimates</span></div>
+          <div class="stat"><b>24+7</b><span data-zh="科技卡与超武进化">Tech Cards &amp; Evolutions</span></div>
+          <div class="stat"><b>15</b><span data-zh="全球多语言支持">Global Languages</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAILER -->
+    <section class="section section-alt" id="trailer">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="实机预告片">Official Gameplay Trailer</p>
+          <h2 data-zh="高能机甲弹幕与全屏大招实机演示">Aegis Core in action</h2>
+          <p data-zh="完整展示 6 台专属机甲战斗、轨道激光齐射、黑洞坍缩、自主分身幻影军团与无畏舰 Boss 激战。">
+            See all 6 battle mechs, dual-slot orbital ultimates, autonomous Mirror Legion clones, weapon evolutions, and colossal sector bosses in real gameplay.
+          </p>
+        </header>
+        <div class="glass-panel video-frame">
+          <video controls preload="none" playsinline poster="aegis-core/trailer-poster.jpg">
+            <source src="aegis-core/trailer.mp4" type="video/mp4">
+            <span data-zh="你的浏览器暂不支持视频播放。">Your browser does not support HTML5 video playback.</span>
+          </video>
+          <div class="trailer-actions">
+            <span data-zh="实机录制 · 16:9 横屏激战 · 含全部核心玩法与大招演示">Captured directly in-engine · 16:9 Landscape Combat · Real Mechs &amp; Ultimates</span>
+            <a class="btn btn-cyan btn-sm" href="https://youtu.be/zx4ZAwBUpiU" target="_blank" rel="noopener noreferrer" data-zh="在 YouTube 观看 1080p ↗">Watch 1080p on YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-UNIT MECH FLEET -->
+    <section class="section" id="mechs">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="六大专属机体 · ACX-01 至 ACX-06">The 6-Unit Mech Fleet</p>
+          <h2 data-zh="从突击先锋到神话羽翼，每台机甲独立定制">Six distinct chassis — each with its own arsenal &amp; kits</h2>
+          <p data-zh="每台机甲均配备独立的 4 项机库强化、2 款浮游武器挂舱、3 款专属涂装（含实装装甲套件）及 2 种专属攻击特效，全部支持游戏内信用点解锁。">
+            Every chassis scales across its own 4-slot Hangar upgrade tree, 2 dedicated hover weapon pods, 3 bespoke liveries with bolt-on armor kits, and 2 signature attack procs — all earnable with Credits.
+          </p>
+        </header>
+
+        <div class="mech-grid">
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-01</span>
+              <span class="tier-pill tier-common" data-zh="★ 普通">★ COMMON</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-vanguard.png" alt="VANGUARD-01" loading="lazy"></div>
+            <h3>VANGUARD-01</h3>
+            <div class="mech-sub" data-zh="均衡突击型 · 全能防线主力">Balanced Assault · All-Round Frontliner</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-pulse.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="双联脉冲炮">Twin Pulse</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-emp.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="电磁新星">EMP Nova</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：极寒冰矛 / 等离子重炮 · 涂装：绯红王牌">Pods: Frostbite Cryo &amp; Plasma Cannon · Skins incl. Crimson Ace</p>
+          </article>
+
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-02</span>
+              <span class="tier-pill tier-rare" data-zh="★★ 稀有">★★ RARE</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-striker.png" alt="STRIKER-X" loading="lazy"></div>
+            <h3>STRIKER-X</h3>
+            <div class="mech-sub" data-zh="高机动刺客 · 刀气穿透与瞬移闪袭">Agile Assassin · Piercing Sword Qi &amp; Blink</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-sword.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="等离子光刃">Plasma Blade</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-dash.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="相位闪袭">Phase Dash</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：绯红苦无 / 烈阳喷焰 · 特效：樱华斩击">Pods: Kunai Storm &amp; Solar Flamer · VFX incl. Sakura Blade</p>
+          </article>
+
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-03</span>
+              <span class="tier-pill tier-rarep" data-zh="★★★ 精良">★★★ RARE+</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-aegis.png" alt="AEGIS-IX" loading="lazy"></div>
+            <h3>AEGIS-IX</h3>
+            <div class="mech-sub" data-zh="重装堡垒 · 贯穿轨炮与反伤护盾">Heavy Juggernaut · Piercing Rail &amp; Reflect Dome</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-rail.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="重型电磁轨炮">Heavy Railgun</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-barrier.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="泰坦力场">Titan Barrier</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：散射火神 / 攻城迫击炮 · 涂装：皇家壁垒">Pods: Scatter Vulcan &amp; Siege Mortar · Skins incl. Royal Bastion</p>
+          </article>
+
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-04</span>
+              <span class="tier-pill tier-epic" data-zh="★★★★ 史诗">★★★★ EPIC</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-swarm.png" alt="SWARM-M7" loading="lazy"></div>
+            <h3>SWARM-M7</h3>
+            <div class="mech-sub" data-zh="无人机指挥官 · 自动追踪导弹与护航僚机">Drone Commander · Homing Salvos &amp; Wingmen</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-homing.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="追踪导弹巢">Homing Pods</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-overclock.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="蜂群超频">Drone Overclock</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：导弹蜂巢 / 狙击激光 · 涂装：蜂后主宰">Pods: Missile Hive &amp; Sniper Laser · Skins incl. Hive Queen</p>
+          </article>
+
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-05</span>
+              <span class="tier-pill tier-legend" data-zh="★★★★★ 传说">★★★★★ LEGENDARY</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-volt.png" alt="VOLT-K4" loading="lazy"></div>
+            <h3>VOLT-K4</h3>
+            <div class="mech-sub" data-zh="电弧特化型 · 连锁高压雷电与冰霜减速">Arc Specialist · Chain Lightning &amp; Cryo Slow</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-tesla.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="特斯拉电弧">Tesla Arc</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-storm.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="雷霆尖塔">Thunder Spire</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：电弧线圈 / 棱镜飞盘 · 涂装：风暴领主">Pods: Arc Coil &amp; Prism Disc · Skins incl. Storm Lord</p>
+          </article>
+
+          <article class="glass-panel mech-card">
+            <div class="mech-card-top">
+              <span class="mech-code">ACX-06</span>
+              <span class="tier-pill tier-mythic" data-zh="★★★★★★ 神话">★★★★★★ MYTHIC</span>
+            </div>
+            <div class="mech-art-box"><img src="aegis-core/mech-nova.png" alt="NOVA-OMEGA" loading="lazy"></div>
+            <h3>NOVA-OMEGA</h3>
+            <div class="mech-sub" data-zh="轨道终极翼 · 悬浮光翼、贯穿光矛与引力奇点">Orbital Apex · Hovering Wings &amp; Plasma Lance</div>
+            <div class="mech-specs">
+              <div class="mech-spec">
+                <img src="aegis-core/wpn-beam.png" alt="" loading="lazy">
+                <div><small data-zh="主武器">Weapon</small><b data-zh="星穹光矛">Plasma Lance</b></div>
+              </div>
+              <div class="mech-spec">
+                <img src="aegis-core/skill-singularity.png" alt="" loading="lazy">
+                <div><small data-zh="超载">Overdrive</small><b data-zh="奇点坍缩">Singularity</b></div>
+              </div>
+            </div>
+            <p class="mech-kit-note" data-zh="专属挂舱：光子长枪 / 星碎散射 · 涂装：烈日君王">Pods: Photon Lance &amp; Star Shard · Skins incl. Solar Sovereign</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 UNIVERSAL ULTIMATES & 7 EVOLUTIONS -->
+    <section class="section section-alt" id="ultimates">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="双槽通用大招 &amp; 超武进化">Universal Ultimates &amp; Evolutions</p>
+          <h2 data-zh="出击前自由装配 2 枚战术大招，战局中合成 7 大超武">Equip 2 tactical ultimates &amp; trigger 7 gold Evolutions</h2>
+          <p data-zh="任意机甲都可在出击前自由搭配两枚震撼大招；局内升级核心科技卡组合即可必出金色「超武进化」，彻底改写弹幕形态。">
+            Any mech can equip two universal ultimates before deployment — then pair specific tech cards mid-run to guarantee gold EVOLVE breakthroughs.
+          </p>
+        </header>
+
+        <div class="ult-grid">
+          <article class="glass-panel ult-card">
+            <div class="ult-icon-wrap"><img src="aegis-core/ult-black-hole.png" alt="Black Hole ultimate icon" loading="lazy"></div>
+            <span class="ult-tag">VORTEX</span>
+            <h3 data-zh="黑洞坍缩">Black Hole</h3>
+            <p data-zh="释放引力奇点吸聚敌群并吞噬敌方弹幕，随后剧烈内爆清屏。">Pulls hostile bots inward, erases enemy fire, then implodes in a shockwave.</p>
+            <span class="ult-cd" data-zh="冷却 24s · 持续 4.2s">CD 24s · 4.2s</span>
+          </article>
+
+          <article class="glass-panel ult-card">
+            <div class="ult-icon-wrap"><img src="aegis-core/ult-time-stop.png" alt="Time Stop ultimate icon" loading="lazy"></div>
+            <span class="ult-tag">CHRONO</span>
+            <h3 data-zh="时空静止">Time Stop</h3>
+            <p data-zh="瞬间冻结全场敌人与所有飞行子弹，唯有你的火力全速倾泻。">Freezes all enemies and hostile bullets in stasis while you fire at full speed.</p>
+            <span class="ult-cd" data-zh="冷却 26s · 持续 5.0s">CD 26s · 5.0s</span>
+          </article>
+
+          <article class="glass-panel ult-card">
+            <div class="ult-icon-wrap"><img src="aegis-core/ult-mirror-legion.png" alt="Mirror Legion ultimate icon" loading="lazy"></div>
+            <span class="ult-tag">CLONES</span>
+            <h3 data-zh="幻影军团">Mirror Legion</h3>
+            <p data-zh="召唤 4 台自主作战的全息分身跃迁入场，独立锁定并猎杀敌群。">Summons 4 autonomous holo-clones that warp across the arena and hunt enemies independently.</p>
+            <span class="ult-cd" data-zh="冷却 24s · 持续 7.5s">CD 24s · 7.5s</span>
+          </article>
+
+          <article class="glass-panel ult-card">
+            <div class="ult-icon-wrap"><img src="aegis-core/ult-emp-storm.png" alt="EMP Storm ultimate icon" loading="lazy"></div>
+            <span class="ult-tag">EMP</span>
+            <h3 data-zh="电磁风暴">EMP Storm</h3>
+            <p data-zh="将满屏敌弹转化为经验核心，瘫痪敌军并引下连环高压闪电。">Converts enemy bullets into XP cores, jams targets, and calls chain lightning.</p>
+            <span class="ult-cd" data-zh="冷却 22s · 持续 4.5s">CD 22s · 4.5s</span>
+          </article>
+
+          <article class="glass-panel ult-card">
+            <div class="ult-icon-wrap"><img src="aegis-core/ult-orbital-beam.png" alt="Orbital Barrage ultimate icon" loading="lazy"></div>
+            <span class="ult-tag">ORBITAL</span>
+            <h3 data-zh="轨道齐射">Orbital Barrage</h3>
+            <p data-zh="锁定首领与密集集群，轰下 10 道毁灭级天基等离子光柱。">Locks onto bosses and dense packs with 10 colossal orbital plasma laser strikes.</p>
+            <span class="ult-cd" data-zh="冷却 25s · 持续 3.8s">CD 25s · 3.8s</span>
+          </article>
+        </div>
+
+        <div class="glass-panel evo-banner">
+          <div class="evo-banner-head">
+            <strong data-zh="⚡ 7 大局内超武进化 + 5 项无尽突破">⚡ 7 Gold Weapon Evolutions + 5 Infinite Limit-Breaks</strong>
+            <span data-zh="搭配 24 张科技卡，构筑永无上限的弹幕流派">Pair 24 roguelite tech cards to unlock guaranteed gold Evolutions</span>
+          </div>
+          <div class="evo-pills">
+            <span class="evo-pill" data-zh="超凡军械 · 等离子爆裂">Ascended Arsenal</span>
+            <span class="evo-pill" data-zh="哨兵羽翼 · 穿甲双倍僚机">Sentinel Wing</span>
+            <span class="evo-pill" data-zh="炼狱箭雨 · 双倍爆炸导弹">Hellfire Rain</span>
+            <span class="evo-pill" data-zh="极寒雷暴 · 眩晕连环电弧">Cryo Tempest</span>
+            <span class="evo-pill" data-zh="引力核心 · 牵引双倍震荡">Graviton Core</span>
+            <span class="evo-pill" data-zh="焦土雷区 · 连锁燃烧地雷">Inferno Minefield</span>
+            <span class="evo-pill" data-zh="壁垒矩阵 · 弹幕反弹光盾">Bastion Matrix</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 COMBAT SECTORS -->
+    <section class="section" id="sectors">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="六大 2.5D 战区">6 Tactical Combat Sectors</p>
+          <h2 data-zh="利用掩体走位与战区词缀，赢取征服赏金">Master cover layouts, sector mutators &amp; conquest bounties</h2>
+          <p data-zh="每张广阔战场拥有独立地貌、战术掩体、特殊词缀与信用点加成；达成第 5 / 10 / 20 波更可领取总计 6,300 信用点战区征服里程碑。">
+            Each sprawling 2.5D arena features distinct tactical cover for kiting enemies, unique combat mutators, Credit multipliers, and 3-tier wave conquest milestones.
+          </p>
+        </header>
+
+        <div class="sector-grid">
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-orbital.jpg" alt="Orbital Station space combat deck" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">BALANCED</span>
+                <span class="sector-bonus" data-zh="标准赏金">STANDARD</span>
+              </div>
+              <h3 data-zh="轨道空间站 · Orbital Station">Orbital Station</h3>
+              <p data-zh="开阔的四翼星港甲板与战术 L 型掩体，适合各类流派上手磨炼。">Open 4-wing orbital deck with tactical L-barricades for clean kiting.</p>
+              <div class="sector-mutator" data-zh="词缀：标准重力 · 均衡实战甲板">Mutator: Standard Gravity · Balanced Deck</div>
+            </div>
+          </article>
+
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-foundry.jpg" alt="Volcanic Foundry industrial smelter arena" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">EXPLOSIVE</span>
+                <span class="sector-bonus">+15% CR</span>
+              </div>
+              <h3 data-zh="熔岩铸造厂 · Volcanic Foundry">Volcanic Foundry</h3>
+              <p data-zh="熔炉支柱与连锁爆破燃料桶阵地，引爆油桶瞬间清场。">Smelter pillars and chain-blast fuel barrel yards for explosive ambushes.</p>
+              <div class="sector-mutator" data-zh="词缀：热能过载 · 武器伤害 +20%">Mutator: Thermal Surge · +20% Weapon DMG</div>
+            </div>
+          </article>
+
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-glacier.jpg" alt="Polar Glacier frozen sniper arena" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">SNIPER</span>
+                <span class="sector-bonus">+15% CR</span>
+              </div>
+              <h3 data-zh="极地冰川 · Polar Glacier">Polar Glacier</h3>
+              <p data-zh="错落冰岩掩体与超宽狙击通道，暴击穿甲流派的主场。">Crisp staggered ice bunkers and wide sniper corridors for precision builds.</p>
+              <div class="sector-mutator" data-zh="词缀：低温光学 · 暴击率 +15%">Mutator: Cryo Optics · +15% Crit Rate</div>
+            </div>
+          </article>
+
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-nexus.jpg" alt="Cyber Nexus neon pylon arena" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">RING</span>
+                <span class="sector-bonus">+20% CR</span>
+              </div>
+              <h3 data-zh="赛博枢纽 · Cyber Nexus">Cyber Nexus</h3>
+              <p data-zh="对称八棱塔圣殿与环形拉扯跑道，超载技能高频连发。">Symmetrical 8-pylon neon sanctuary built for circular kiting and ability spam.</p>
+              <div class="sector-mutator" data-zh="词缀：超频电网 · 技能冷却 -18%">Mutator: Overclock Grid · -18% Skill CD</div>
+            </div>
+          </article>
+
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-citadel.jpg" alt="Solar Citadel golden fortress colosseum" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">FORTRESS</span>
+                <span class="sector-bonus">+25% CR</span>
+              </div>
+              <h3 data-zh="烈阳要塞 · Solar Citadel">Solar Citadel</h3>
+              <p data-zh="四角堡垒拱卫的宏伟角斗场，冲击高分与首领赏金的终极舞台。">Grand solar colosseum flanked by four corner bastion gates for high-score runs.</p>
+              <div class="sector-mutator" data-zh="词缀：烈阳悬赏 · 首领得分 +35%">Mutator: Solar Bounty · +35% Boss Score</div>
+            </div>
+          </article>
+
+          <article class="glass-panel sector-card">
+            <img src="aegis-core/sector-biodome.jpg" alt="Verdant Bio-Dome emerald conservatory arena" loading="lazy">
+            <div class="sector-body">
+              <div class="sector-top">
+                <span class="sector-tag">GARDEN</span>
+                <span class="sector-bonus">+15% CR</span>
+              </div>
+              <h3 data-zh="翡翠生态穹顶 · Verdant Bio-Dome">Verdant Bio-Dome</h3>
+              <p data-zh="绿意盎然的六边形生态廊道，持续纳米自愈助你冲击极限波次。">Overgrown emerald conservatory with flowing hex lanes and steady hull repair.</p>
+              <div class="sector-mutator" data-zh="词缀：生态修复场 · 每秒回复 +1.8 装甲">Mutator: Bio-Regen Field · +1.8 HP/s Regen</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENEMIES & BOSSES -->
+    <section class="section section-alt" id="enemies">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="敌军图鉴与巨型首领">Hostile Swarm &amp; Mega Bosses</p>
+          <h2 data-zh="8 类失控机械敌军 + 每 5 波降临的巨型首领">8 rogue bot archetypes &amp; scaling bosses every 5 waves</h2>
+          <p data-zh="敌军从四方甲板、空投舱与跃迁裂隙蜂拥而至——善用掩体规避火力，留好大招迎战钢铁无畏舰与虚空领主。">
+            Hostiles storm in from deck edges, orbital drop pods, and warp rifts — weave around bunkers and save your Ultimates for Wave 5, 10, 15+ boss showdowns.
+          </p>
+        </header>
+
+        <div class="enemy-grid">
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-drone.png" alt="Swarm Drone" loading="lazy"></div>
+            <div>
+              <h3 data-zh="蜂群无人机 · Swarm Drone">Swarm Drone</h3>
+              <div class="enemy-meta" data-zh="高速集群 · 压迫走位">Fast Swarm · Flanker</div>
+              <p data-zh="成群涌来的前排先锋，考验你的范围清怪与穿甲火力。">Relentless frontline packs that test sustained AoE and pierce builds.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-heavy.png" alt="Siege Heavy" loading="lazy"></div>
+            <div>
+              <h3 data-zh="重装攻坚机 · Siege Heavy">Siege Heavy</h3>
+              <div class="enemy-meta" data-zh="厚甲推进 · 重击单位">Armored Bruiser · Tank</div>
+              <p data-zh="高耐久重甲单位，后期进阶为发射弹幕的「钢铁方阵」。">High-hull assault chassis that evolves into ranged Iron Phalanx units.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-turret.png" alt="Drop Turret" loading="lazy"></div>
+            <div>
+              <h3 data-zh="空投炮塔 · Drop Turret">Drop Turret</h3>
+              <div class="enemy-meta" data-zh="空投部署 · 远程狙击">Orbital Drop · Ranged</div>
+              <p data-zh="从天而降架设火力网，利用掩体或 EMP 风暴清除敌弹。">Drops straight onto the deck to lock down lanes with steady plasma fire.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-splitter.png" alt="Splitter Core" loading="lazy"></div>
+            <div>
+              <h3 data-zh="分裂核心 · Splitter Core">Splitter Core</h3>
+              <div class="enemy-meta" data-zh="摧毁分裂 · 高爆变种">Splits x3 · Spark Bomber</div>
+              <p data-zh="被击毁时会裂解出 3 枚微型碎片，用范围震荡或雷电一网打尽。">Bursts into 3 Micro Shards on death — clear with chain lightning or splash.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-dreadnought.png" alt="Iron Dreadnought Boss" loading="lazy"></div>
+            <div>
+              <h3 data-zh="钢铁无畏舰 · Iron Dreadnought">Iron Dreadnought</h3>
+              <div class="enemy-meta" data-zh="战区首领 · 重型弹幕">Sector Boss · Heavy Barrage</div>
+              <p data-zh="身披重甲的巨型陆战母舰，以扇形齐射封锁战场，释放轨道齐射正面击穿！">Colossal armored juggernaut flooding the arena with sweeping salvos.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel enemy-card">
+            <div class="enemy-art"><img src="aegis-core/e-overlord.png" alt="Void Overlord Boss" loading="lazy"></div>
+            <div>
+              <h3 data-zh="虚空领主 · Void Overlord">Void Overlord</h3>
+              <div class="enemy-meta" data-zh="深空首领 · 跃迁召唤">Apex Boss · Warp Summoner</div>
+              <p data-zh="高机动深空主宰，伴随高能弹幕与增援狂潮，用时空静止锁定胜局！">High-speed cosmic sovereign unleashing bullet storms and warp reinforcements.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section" id="screens">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="高清实机画面">In-Game Screenshots</p>
+          <h2 data-zh="点击任意画面查看大图">Tap any screen for full view</h2>
+        </header>
+        <div class="shots">
+          <button class="shot" type="button"><img src="aegis-core/shots/01_command_deck.jpg" alt="Aegis Core Command Deck with NOVA-OMEGA" loading="lazy"></button>
+          <button class="shot" type="button"><img src="aegis-core/shots/02_mech_hangar.jpg" alt="Aegis Core Mech Hangar upgrades, weapon pods, and liveries" loading="lazy"></button>
+          <button class="shot" type="button"><img src="aegis-core/shots/03_combat_orbital.jpg" alt="Orbital Station 2.5D mech arena combat" loading="lazy"></button>
+          <button class="shot" type="button"><img src="aegis-core/shots/04_sector_foundry.jpg" alt="Volcanic Foundry explosive arena showdown" loading="lazy"></button>
+          <button class="shot" type="button"><img src="aegis-core/shots/05_sector_glacier.jpg" alt="Polar Glacier high-crit combat lane" loading="lazy"></button>
+          <button class="shot" type="button"><img src="aegis-core/shots/06_tactical_ultimates.jpg" alt="Orbital Barrage and Mirror Legion tactical ultimates" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="常见问题与支持">FAQ &amp; Support</p>
+          <h2 data-zh="出击前你需要知道的">Good to know before deployment</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary data-zh="《神盾核心》免费吗？全部机甲和涂装都能免费获得吗？">Is Aegis Core free? Can I unlock every mech without paying?</summary>
+            <p data-zh="完全免费！全部 6 台机甲、12 款专属武器挂舱、18 款专属涂装、12 种攻击特效以及 48 项成就均可直接通过局内信用点、战区征服里程碑和每日契约免费解锁，没有任何抽卡或体力限制。商店仅提供可选的「去除广告」与快捷礼包。">Yes! All 6 mechs, 12 dedicated weapon pods, 18 bespoke liveries, 12 attack styles, and 48 achievements can be earned with Credits through combat runs, Daily Contracts, and Sector Conquest milestones — no gacha and no stamina timers. Optional Remove Ads and convenience bundles are available in the Supply Store.</p>
+          </details>
+          <details>
+            <summary data-zh="支持哪些全球排行榜与社交功能？">What leaderboards and live features are included?</summary>
+            <p data-zh="支持 Apple Game Center（iOS）与 Google Play Games（Android）全球积分榜，同时内置轻量化全球战报播报、赛后高光战绩一键分享卡片与每周排行奖励。">Global rankings sync with Apple Game Center (iOS) and Google Play Games Services (Android), alongside weekly rank rewards, live pilot victory ticker highlights, and one-tap end-of-run share cards.</p>
+          </details>
+          <details>
+            <summary data-zh="没有网络也能玩吗？">Can I play offline?</summary>
+            <p data-zh="可以！无需注册账号，全战区战斗、机库升级与单机进度均支持离线畅玩。仅在同步全球排行榜、查看实时战报或观看可选激励视频时需要联网。">Yes! No account is required and every arena, mech upgrade, and achievement works offline. Only global leaderboards, live ticker updates, and optional rewarded ads require an internet connection.</p>
+          </details>
+          <details>
+            <summary data-zh="发现 Bug 有奖励吗？怎么联系开发者？">Is there a bug bounty? How do I report a bug?</summary>
+            <p>
+              <span data-zh="有！在首页点击「反馈漏洞」按钮即可自动复制你的玩家 ID 与诊断信息，发送邮件至">Yes! Tap the Report a Bug button on the Command Deck to copy your Player ID and diagnostics and email</span>
+              <a href="mailto:zrl0420@gmail.com?subject=Aegis%20Core%20Bug%20Report">zrl0420@gmail.com</a>.
+              <span data-zh="经确认的有效问题反馈将获赠专属信用点礼包码，直接在游戏内兑换！">Verified bug reports receive a personal Credits gift code redeemable right inside the game!</span>
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="wrap">
+        <img class="final-icon" src="aegis-core/icon-192.png" alt="Aegis Core app icon" width="96" height="96" loading="lazy">
+        <h2 data-zh="启动反应堆，制霸星际竞技场！">Ignite the Core. Own the Arena.</h2>
+        <p data-zh="6 台定制机甲 · 6 大战区 · 5 大战术大招 · 15 种语言免费畅玩">6 Custom Mechs · 6 Combat Sectors · 5 Universal Ultimates · Free in 15 Languages</p>
+        <div class="cta-row">
+          <a class="btn btn-store" href="https://apps.apple.com/app/id6846889242" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small data-zh="前往下载">Download on the <span class="store-badge-note">iOS</span></small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.aegiscore" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small data-zh="前往下载">Get it on <span class="store-badge-note">Android</span></small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+          <a class="btn btn-deploy" href="#top" data-zh="▲ 返回指挥甲板">▲ Back to Command Deck</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Renlong Zhang &middot; Aegis Core: Mech Arena / 神盾核心</p>
+      <nav aria-label="Footer">
+        <a href="/aegis-core/privacy.html" data-zh="隐私政策">Privacy Policy</a>
+        <a href="/aegis-core/delete-data.html" data-zh="数据删除">Delete Data</a>
+        <a href="/games/" data-zh="更多游戏">More Games</a>
+        <a href="mailto:zrl0420@gmail.com" data-zh="联系支持">Contact Support</a>
+        <a href="/" data-zh="开发者主页">Developer Home</a>
+      </nav>
+      <p class="fine" data-zh="Apple、App Store、Game Center 为 Apple Inc. 商标；Google Play 为 Google LLC 商标。">Apple, the App Store, and Game Center are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="data:," alt="">
+  </dialog>
+
+  <script src="aegis-core/site.js"></script>
+</body>
+</html>
