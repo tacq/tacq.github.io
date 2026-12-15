@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Lumi Keepers — Sunlit 2.5D Fantasy Tower Defense | 守护露米</title>
+  <meta name="description" content="Lumi Keepers (守护露米) is a cozy sunlit 2.5D isometric fantasy tower defense for iOS and Android. Protect baby star Lumi across 5 luminous realms, 40 handcrafted levels, 10 realm weapons, 10 Resonance combos, and endless Gloom Tide.">
+  <meta name="theme-color" content="#0d9488">
+  <link rel="canonical" href="https://tacq.github.io/games/lumi-keepers.html">
+  <link rel="icon" type="image/png" href="lumi-keepers/favicon-64.png">
+  <link rel="apple-touch-icon" href="lumi-keepers/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lumi Keepers — Sunlit 2.5D Fantasy Tower Defense">
+  <meta property="og:description" content="Protect baby star Lumi across 5 magical realms, 40 levels, 10 original weapons, and 10 Resonance combos. Free in 15 languages.">
+  <meta property="og:url" content="https://tacq.github.io/games/lumi-keepers.html">
+  <meta property="og:image" content="https://tacq.github.io/games/lumi-keepers/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="lumi-keepers/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳到正文">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Lumi Keepers home">
+        <img src="lumi-keepers/icon-192.png" alt="" width="38" height="38">
+        <span class="brand-word"><b>LUMI</b> <i>KEEPERS</i></span>
+      </a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#story" data-zh="故事">Story</a>
+        <a href="#trailer" data-zh="预告片">Trailer</a>
+        <a href="#realms" data-zh="五大世界">Realms</a>
+        <a href="#weapons" data-zh="武器">Weapons</a>
+        <a href="#enemies" data-zh="幽影怪">Enemies</a>
+        <a href="#screens" data-zh="截图">Screenshots</a>
+        <a href="#faq" data-zh="常见问题">FAQ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="lang-btn" type="button" id="lang-toggle" aria-label="Switch language">中文</button>
+        <a class="btn btn-coral btn-sm" href="#download" data-zh="获取游戏">Get Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div>
+          <p class="kicker" data-zh="2.5D 治愈奇幻塔防 · iOS &amp; ANDROID">Sunlit 2.5D Fantasy Tower Defense · iOS &amp; Android</p>
+          <h1 class="hero-title">Lumi <span>Keepers</span></h1>
+          <p class="tagline" data-zh="一颗落入秘境的小星灵，等你唤醒五大世界守护她。">A baby star fell into a sunlit sanctuary. Awaken five realms to protect her.</p>
+          <p class="lede" data-zh="在浮空秘境岛屿上构筑星辉防线：10 种各具特色的奇幻圣物武器、10 种相邻共鸣连携、40 道精心设计的关卡与无尽「幽潮」模式。15 种语言免费畅玩，支持离线游玩与全球排行榜。">
+            Build tactical starlight defenses across lush 2.5D floating islands. Master 10 original realm weapons, trigger 10 adjacency Resonance combos, unleash Starfall &amp; Sunburst ultimates, and hold the line across 40 handcrafted levels and endless Gloom Tide.
+          </p>
+          <div class="cta-row" id="download">
+            <a class="btn btn-store" href="https://apps.apple.com/app/id6847422657" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small data-zh="即将登陆">Download on the <span class="store-badge-note">Coming Soon</span></small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.lumikeepers" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small data-zh="即将登陆">Get it on <span class="store-badge-note">Coming Soon</span></small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+            <a class="btn btn-ghost" href="#trailer" data-zh="▶ 观看实机预告">▶ Watch Trailer</a>
+          </div>
+          <ul class="chips" aria-label="Highlights">
+            <li data-zh="40 关 · 5 大奇幻世界">40 Levels · 5 Realms</li>
+            <li data-zh="10 款无花盆原创武器">10 Original Weapons</li>
+            <li data-zh="Game Center &amp; Play 排行榜">Global Leaderboards</li>
+            <li data-zh="支持 15 种语言 · 离线可玩">15 Languages · Offline</li>
+          </ul>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-lumi-row">
+            <img class="hero-weapon" src="lumi-keepers/w-blaster.png" alt="Seed Pod starlight cannon" width="118" height="140">
+            <img class="hero-lumi" id="hero-lumi-img" src="lumi-keepers/lumi-joy.png" alt="Lumi the baby star spirit floating above moss and stardust" width="170" height="220">
+            <img class="hero-weapon hero-weapon-r" src="lumi-keepers/w-zapper.png" alt="Firefly Bell lightning conduit" width="118" height="140">
+          </div>
+          <div class="hero-stage-cap" data-zh="点击切换小星灵露米的表情！">Tap to change Lumi's mood!</div>
+          <div class="mood-dots" role="group" aria-label="Lumi mood">
+            <button type="button" class="mood-dot is-active" data-src="lumi-keepers/lumi-joy.png" aria-pressed="true" data-zh="开心">Joy</button>
+            <button type="button" class="mood-dot" data-src="lumi-keepers/lumi-calm.png" aria-pressed="false" data-zh="微笑">Calm</button>
+            <button type="button" class="mood-dot" data-src="lumi-keepers/lumi-wink.png" aria-pressed="false" data-zh="眨眼">Wink</button>
+            <button type="button" class="mood-dot" data-src="lumi-keepers/lumi-brave.png" aria-pressed="false" data-zh="勇敢">Brave</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="At a glance">
+      <div class="wrap stats-inner">
+        <div class="stat"><b>40</b><span data-zh="精心调优关卡">Handcrafted Levels</span></div>
+        <div class="stat"><b>5</b><span data-zh="昼光秘境世界">Sunlit Realms</span></div>
+        <div class="stat"><b>10</b><span data-zh="三阶圣物武器">3-Tier Weapons</span></div>
+        <div class="stat"><b>10</b><span data-zh="相邻共鸣连携">Resonance Combos</span></div>
+        <div class="stat"><b>15</b><span data-zh="全球多语言支持">Languages</span></div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="section" id="story">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="世界观故事">The Story</p>
+          <h2 data-zh="为什么要守护露米？幽影怪从何而来？">Why we defend Lumi — and where the Gloomlings come from</h2>
+          <p data-zh="一颗古老的恒星在沉睡前，向大地坠下了一枚温暖的小星灵。她的光芒唤醒了荒野中的古老圣坛，也引来了裂缝深处饥饿的幽影怪。">
+            Before an ancient star drifted to sleep, she dropped a tiny golden seed of light onto the floating realms below. Her warmth awakened the sanctuaries — and drew hungry shadows from the cracks beneath.
+          </p>
+        </header>
+        <div class="story-grid">
+          <article class="story-card">
+            <img src="lumi-keepers/story-1.jpg" alt="A falling golden star seed over a starlit forest" width="540" height="540" loading="lazy">
+            <div class="story-body">
+              <span class="story-num" data-zh="第一章">Chapter 01</span>
+              <h3 data-zh="坠落的星种">The Falling Star</h3>
+              <p data-zh="夜空中的古老母星陷入长眠，留下一颗名为「露米」的幼小星灵坠向浮空秘境。">An ancient star sleeps, releasing Lumi — a tiny warm baby star drifting down into the realms.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="lumi-keepers/story-2.jpg" alt="Lumi lands beside a glowing purple rift" width="540" height="540" loading="lazy">
+            <div class="story-body">
+              <span class="story-num" data-zh="第二章">Chapter 02</span>
+              <h3 data-zh="秘境裂隙">The Gloom Rift</h3>
+              <p data-zh="露米落在苔藓与微光环绕的秘境边缘，不远处一道紫色暗影裂隙悄然张开。">Lumi lands softly above a moss ring — right beside an ancient crack leaking restless violet mist.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="lumi-keepers/story-3.jpg" alt="Mischievous Gloomlings creeping from the shadows" width="540" height="540" loading="lazy">
+            <div class="story-body">
+              <span class="story-num" data-zh="第三章">Chapter 03</span>
+              <h3 data-zh="饥饿的幽影怪">Hungry Gloomlings</h3>
+              <p data-zh="被星光吸引的幽影怪成群爬出裂隙，在「巨口母皇」的驱使下企图吞噬露米的光芒。">Drawn by Lumi's light, swarms of mischievous Gloomlings march along the winding trails toward her.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="lumi-keepers/story-4.jpg" alt="Sanctuary weapons protecting Lumi at dusk" width="540" height="540" loading="lazy">
+            <div class="story-body">
+              <span class="story-num" data-zh="第四章">Chapter 04</span>
+              <h3 data-zh="秘境守护者觉醒">The Keepers Awaken</h3>
+              <p data-zh="你是守护者！在五大世界唤醒星纹炮台、组合元素共鸣，一路护送露米重返苍穹。">As Keeper, you awaken ancient sanctuary weapons, link Resonances, and guard Lumi until she shines whole again.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAILER PLACEHOLDER -->
+    <section class="section section-alt" id="trailer">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="实机预告">Gameplay Trailer</p>
+          <h2 data-zh="60 秒感受昼光秘境塔防">Lumi Keepers in 60 seconds</h2>
+          <p data-zh="预告片正在制作中——上线后将在此嵌入完整实机视频。">Official launch trailer coming soon — gameplay video link placeholder ready for release.</p>
+        </header>
+        <div class="trailer-box">
+          <img class="trailer-poster" src="lumi-keepers/trailer-poster.jpg" alt="Lumi Keepers sunlit sanctuary lagoon vista" width="1200" height="630" loading="lazy">
+          <div class="trailer-overlay">
+            <div class="play-badge" aria-hidden="true">&#9654;</div>
+            <h3 data-zh="官方实机预告片 · 即将上线">Official Gameplay Trailer · Coming Soon</h3>
+            <p data-zh="展示五大昼光秘境、10 款三阶圣物武器瞄准联动、星陨/烈阳大招与无尽幽潮挑战。">
+              Featuring all 5 sunlit realms, 10 pivoting 3-tier sanctuary weapons, Resonance combos, Starfall &amp; Sunburst ultimates, and endless Gloom Tide.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 REALMS -->
+    <section class="section" id="realms">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="五大世界 · 40 关">5 Realms · 40 Levels</p>
+          <h2 data-zh="穿越五座风格迥异的昼光浮空秘境">Journey across five luminous floating realms</h2>
+          <p data-zh="每座世界 8 道关卡 + 专属地形障碍与首领战，通关第 1 区域更可解锁无尽「幽潮」模式。">
+            Eight handcrafted levels and a boss showdown per land, each introducing new weapons, biome props, and enemy affixes.
+          </p>
+        </header>
+        <div class="realm-grid">
+          <article class="realm-card">
+            <img src="lumi-keepers/realm-sky.jpg" alt="Skyreach floating sanctuary arches" width="600" height="360" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="区域 1 · 1-8 关">Land 1 · Lv 1–8</span>
+              <h3 data-zh="天穹秘境 Skyreach">Skyreach</h3>
+              <p data-zh="云端瀑布、星纹石拱与青翠高地，解锁基础五塔与速通排行榜。">Sunlit cloud waterfalls, golden star-arches, and Skyreach Speedrun leaderboards.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="lumi-keepers/realm-jungle.jpg" alt="Wildroot Jungle emerald lagoon" width="600" height="360" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="区域 2 · 9-16 关">Land 2 · Lv 9–16</span>
+              <h3 data-zh="荒根丛林 Wildroot Jungle">Wildroot Jungle</h3>
+              <p data-zh="翡翠溪谷、木桥与热带果篮，解锁直线穿透「风轮灵旋」。">Glowing emerald rivers, wooden bridges, and the piercing Petal Pinwheel.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="lumi-keepers/realm-desert.jpg" alt="Sunscorch Dunes sandstone oasis" width="600" height="360" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="区域 3 · 17-24 关">Land 3 · Lv 17–24</span>
+              <h3 data-zh="炽沙绿洲 Sunscorch Dunes">Sunscorch Dunes</h3>
+              <p data-zh="暖金沙岩遗迹与绿洲碧泉，解锁叠毒破甲「针刺仙人掌」。">Warm sandstone arches, turquoise oases, and armor-melting Needle Cactus.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="lumi-keepers/realm-snow.jpg" alt="Frostpeak alpine crystal valley" width="600" height="360" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="区域 4 · 25-32 关">Land 4 · Lv 25–32</span>
+              <h3 data-zh="霜峰晶谷 Frostpeak">Frostpeak</h3>
+              <p data-zh="极光冰瀑与雪顶古塔，解锁超远穿透爆破「星火礼炮」。">Alpine crystal waterfalls, aurora skies, and map-wide Firework Rockets.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="lumi-keepers/realm-sea.jpg" alt="Coral Deep sunlit turquoise reef" width="600" height="360" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="区域 5 · 33-40 关">Land 5 · Lv 33–40</span>
+              <h3 data-zh="珊瑚深湾 Coral Deep">Coral Deep</h3>
+              <p data-zh="阳光波纹泻湖与沉没石拱，解锁重击子母弹「潮汐锚炮」。">Sunlit reef caustics, pearl clams, and cluster-bombing Coral Anchors.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 WEAPONS -->
+    <section class="section section-alt" id="weapons">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="10 款原创圣物武器">10 Sanctuary Weapons</p>
+          <h2 data-zh="逐步解锁，每款都带战术指引与共鸣连携">Progressive unlocks with tactical roles &amp; Resonance combos</h2>
+          <p data-zh="每一款武器都拥有 3 阶进化外观与独立刚体瞄准炮头，相邻摆放不同武器可激活 10 种强力共鸣效果。">
+            Every tower evolves across 3 crafted tiers with rigid aiming turrets and pairs with neighbors to trigger 10 Resonance synergies.
+          </p>
+        </header>
+        <div class="unit-grid">
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-blaster.png" alt="Seed Pod Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="星种炮 · Seed Pod">Seed Pod</h3>
+              <div class="unit-meta" data-zh="单体速射 · 对空对地 · 第 1 关解锁">Fast Single · Air &amp; Ground · Lv 1</div>
+              <p data-zh="苔藓星纹石座上的全能射手，高崖加成下射程更远。">All-round starlight cannon on a mossy runestone pedestal.</p>
+              <div class="unit-tip" data-zh="共鸣：配冰霜百合触发「冰屑」减速">Combo: Frost Lily &rarr; Ice Shards slow</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-frost.png" alt="Frost Lily Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="冰霜百合 · Frost Lily">Frost Lily</h3>
+              <div class="unit-meta" data-zh="范围冰环减速 · 对空对地 · 第 1 关解锁">AoE Slow Pulse · Air &amp; Ground · Lv 1</div>
+              <p data-zh="放在转角处克制高速突袭怪，让周围友军多打一倍时间。">Crystal ice-lotus that chills crowds around tight bends.</p>
+              <div class="unit-tip" data-zh="共鸣：与星种炮 / 炽焰葫芦 / 萤铃均有连携">Combo: Links with Blaster, Mortar, Zapper &amp; Pinwheel</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-mortar.png" alt="Ember Gourd Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="炽焰葫芦 · Ember Gourd">Ember Gourd</h3>
+              <div class="unit-meta" data-zh="远程重型溅射 · 仅对地 · 第 2 关解锁">Long-Range Splash · Ground Only · Lv 2</div>
+              <p data-zh="古树盘根底座上的火焰炮，专克密集小怪与分裂果冻怪。">Fiery gourd catapult that crushes packed swarms and Jellops.</p>
+              <div class="unit-tip" data-zh="共鸣：配冰霜百合「碎冰」+40% 伤害">Combo: Frost Lily &rarr; Shatter (+40% dmg)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-zapper.png" alt="Firefly Bell Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="萤铃 · Firefly Bell">Firefly Bell</h3>
+              <div class="unit-meta" data-zh="连锁闪电 · 无视护甲 · 第 3 关解锁">Chain Lightning · Armor Pierce · Lv 3</div>
+              <p data-zh="灵木星铃释放 3-5 跳闪电链，直接击穿石壳怪的重甲。">Spirit-branch crystal bells arcing lightning through armor.</p>
+              <div class="unit-tip" data-zh="共鸣：配冰霜百合「超导」+1 弹射">Combo: Frost Lily &rarr; Superconduct (+1 chain)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-sprout.png" alt="Coin Sprout Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="摇钱星树 · Coin Sprout">Coin Sprout</h3>
+              <div class="unit-meta" data-zh="每波产出星辉 · 经济核心 · 第 3 关解锁">Wave Glow Income · Economy · Lv 3</div>
+              <p data-zh="扎根紫晶晶簇的星愿金树，尽早种在后排快速养出满阶防线。">Amethyst-geode wish tree generating bonus Glow every wave.</p>
+              <div class="unit-tip" data-zh="共鸣：邻近主力塔触发「赏金」击杀 +2 星辉">Combo: Any damage tower &rarr; Bounty (+2 Glow/kill)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-sunbeam.png" alt="Sun Lens Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="聚光棱镜 · Sun Lens">Sun Lens</h3>
+              <div class="unit-meta" data-zh="持续递增射线 · 破甲杀 Boss · 第 5 关解锁">Ramping Laser · Up to 3x · Lv 5</div>
+              <p data-zh="日晷星仪持续锁定巨口母皇或铁壳怪，3 秒内伤害飙升至 3 倍。">Celestial astrolabe beam ramping to 3x DPS on tough bosses.</p>
+              <div class="unit-tip" data-zh="共鸣：配萤铃「过载」升温速度翻倍">Combo: Firefly Bell &rarr; Overcharge (2x ramp)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-pinwheel.png" alt="Petal Pinwheel Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="风轮灵旋 · Petal Pinwheel">Petal Pinwheel</h3>
+              <div class="unit-meta" data-zh="直线穿透飞刃 · 对空对地 · 第 9 关解锁">Line Pierce Blades · Air &amp; Ground · Lv 9</div>
+              <p data-zh="顺着直路摆放，高速旋转风刃一箭穿心整排敌人。">Sky-stone wind turbine slicing entire straight lanes at once.</p>
+              <div class="unit-tip" data-zh="共鸣：配冰霜百合「寒风」附带减速">Combo: Frost Lily &rarr; Frost Gale (20% slow)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-cactus.png" alt="Needle Cactus Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="针刺仙人掌 · Needle Cactus">Needle Cactus</h3>
+              <div class="unit-meta" data-zh="三层叠毒 · 无视护甲 · 第 17 关解锁">Stacking Poison · Armor Pierce · Lv 17</div>
+              <p data-zh="沙岩碧玉座上的沙漠守卫，剧毒专克高甲与再生词缀幽影怪。">Stacks armor-piercing poison 3x to melt Armored &amp; Regen foes.</p>
+              <div class="unit-tip" data-zh="共鸣：配萤铃「毒电火花」+30% 电伤">Combo: Firefly Bell &rarr; Venom Spark (+30% zap)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-rocket.png" alt="Firework Rocket Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="星火礼炮 · Firework Rocket">Firework Rocket</h3>
+              <div class="unit-meta" data-zh="全图超远射程 · 穿透+爆炸 · 第 25 关解锁">Extreme Range · Pierce &amp; Blast · Lv 25</div>
+              <p data-zh="雪顶木龛发射的星火飞弹，穿透沿途敌人并在终点绽放范围爆炸。">Long-range firework volley piercing lines before detonating.</p>
+              <div class="unit-tip" data-zh="共鸣：配炽焰葫芦「齐射」射速 +20%">Combo: Ember Gourd &rarr; Barrage (+20% speed)</div>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="lumi-keepers/w-anchor.png" alt="Coral Anchor Tier 3" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="潮汐锚炮 · Coral Anchor">Coral Anchor</h3>
+              <div class="unit-meta" data-zh="重击+珍珠子母弹 · 仅对地 · 第 33 关解锁">Heavy Hit + Bomblets · Ground · Lv 33</div>
+              <p data-zh="珊瑚礁石重炮砸下巨额单伤，并向四周散射弹跳珍珠子母弹。">Massive anchor smash scattering pearl bomblets to nearby foes.</p>
+              <div class="unit-tip" data-zh="共鸣：配星种炮「激流」附带眩晕">Combo: Seed Pod &rarr; Riptide (brief stun)</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENEMIES -->
+    <section class="section" id="enemies">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="幽影怪图鉴与词缀">Gloomlings &amp; Bosses</p>
+          <h2 data-zh="7 类特色幽影怪 + 3 种高难词缀">Seven Gloomling classes &amp; three tactical affixes</h2>
+          <p data-zh="后期关卡更有「迅捷」、「重甲」、「再生」三大词缀加持，考验你的武器搭配与集火时机。">
+            Later realms add Swift, Armored, and Regenerating affixes — every enemy rewards a clear tactical counter.
+          </p>
+        </header>
+        <div class="unit-grid">
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-puff.png" alt="Puff Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="噗噗怪 · Puff">Puff</h3>
+              <div class="unit-meta" data-zh="地面 · 集群先锋">Ground · Swarm</div>
+              <p data-zh="最常见的调皮幽影怪，成群结队冲向露米。">Hungry, squishy frontline swarmers that test steady DPS.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-zipper.png" alt="Zipper Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="疾影怪 · Zipper">Zipper</h3>
+              <div class="unit-meta" data-zh="地面 · 爆发冲刺">Ground · Dash Speedster</div>
+              <p data-zh="移动极快且会周期性加速冲刺，用冰霜百合减速最有效。">Blazing fast with periodic dash bursts — slow it with Frost Lily.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-shellback.png" alt="Shellback Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="石壳怪 · Shellback">Shellback</h3>
+              <div class="unit-meta" data-zh="地面 · 50% 物理护甲">Ground · Heavy Armor</div>
+              <p data-zh="厚重石壳减免一半物理伤害，受伤时还会缩壳！用萤铃、聚光棱镜或毒刺克制。">Stone plates halve physical shots; counter with Zapper, Sunbeam, or Cactus.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-jellop.png" alt="Jellop Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="果冻怪 · Jellop">Jellop</h3>
+              <div class="unit-meta" data-zh="地面 · 净化后一分为二">Ground · Splits on Defeat</div>
+              <p data-zh="被击败时会分裂成两只敏捷小果冻，用炽焰葫芦溅射一网打尽。">Splits into two speedy Jellets — Ember Gourd splash clears both.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-flitter.png" alt="Flitter Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="暗翼蛾 · Flitter">Flitter</h3>
+              <div class="unit-meta" data-zh="飞行 · 免疫纯地面炮塔">Flying · Air Unit</div>
+              <p data-zh="凌空飞过防线！葫芦炮与锚炮无法命中，务必搭配对空火力。">Hovers over ground-only blasts — mix in Blasters, Zappers, or Pinwheels.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-wisp.png" alt="Wisp Gloomling" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="护盾幽火 · Wisp">Wisp</h3>
+              <div class="unit-meta" data-zh="辅助 · 为同伴套盾">Support · AoE Shielder</div>
+              <p data-zh="周期性为周围幽影怪施加光盾，点击它手动集火优先清除！">Shields nearby allies — tap it to focus fire first.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-maw.png" alt="Mother Maw Boss" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="巨口母皇 · Mother Maw">Mother Maw</h3>
+              <div class="unit-meta" data-zh="区域首领 · 沉默冲击波">Realm Boss · Hush Pulse</div>
+              <p data-zh="盘踞在每座秘境终点的巨型首领，释放「静默波」暂时封印炮塔，用烈阳大招唤醒全军！">Massive realm boss whose Hush Pulse silences towers — counter with Sunburst and Sun Lens!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section section-alt" id="screens">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="实机画面">Screenshots</p>
+          <h2 data-zh="点击查看大图">Tap any screen for full view</h2>
+        </header>
+        <div class="shots">
+          <button class="shot" type="button"><img src="lumi-keepers/shots/01_home.jpg" alt="Lumi Keepers home screen with live floating island diorama" loading="lazy"></button>
+          <button class="shot" type="button"><img src="lumi-keepers/shots/02_map.jpg" alt="Skyreach world map with 3D jewel medallions" loading="lazy"></button>
+          <button class="shot" type="button"><img src="lumi-keepers/shots/03_jungle.jpg" alt="Wildroot Jungle 2.5D isometric battle" loading="lazy"></button>
+          <button class="shot" type="button"><img src="lumi-keepers/shots/04_sea.jpg" alt="Coral Deep sunlit lagoon battle" loading="lazy"></button>
+          <button class="shot" type="button"><img src="lumi-keepers/shots/05_unlock.jpg" alt="New weapons unlocked tactical guide popup" loading="lazy"></button>
+          <button class="shot" type="button"><img src="lumi-keepers/shots/06_rankings.jpg" alt="Global leaderboards and speedrun rankings" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="常见问题与支持">FAQ &amp; Support</p>
+          <h2 data-zh="游玩前你需要知道的">Good to know before you defend</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary data-zh="《守护露米》免费吗？有付费墙吗？">Is Lumi Keepers free? Are there paywalls?</summary>
+            <p data-zh="完全免费！全部 40 道关卡、10 款武器、无尽幽潮、32 项成就和全部研究树均可靠游玩三星与通关免费解锁，绝不售卖星级或抽卡。商店仅提供可选的一次性「去除广告」。">Yes! Every level, weapon, achievement, and Research upgrade is earned purely by playing — no gacha, no stamina timers, and no paywalls. An optional one-time Remove Ads purchase clears interstitials and grants instant bonus rewards.</p>
+          </details>
+          <details>
+            <summary data-zh="支持哪些排行榜？">What global leaderboards are included?</summary>
+            <p data-zh="支持 Apple Game Center（iOS）与 Google Play Games（Android）四大榜单：总星数、无尽幽潮最高波次、天穹区域 1-8 关累计速通时间、以及累计净化幽影怪数量。">Four global boards across Apple Game Center (iOS) and Google Play Games Services (Android): Total Stars, Gloom Tide Wave, Skyreach Speedrun (Levels 1–8 combined best time), and Gloomlings Purified.</p>
+          </details>
+          <details>
+            <summary data-zh="没有网络也能玩吗？">Can I play offline?</summary>
+            <p data-zh="可以！无需注册账号，全战役均可离线畅玩。仅在上传全球排行榜或观看可选奖励视频时需要联网。">Yes! No account is required and the full campaign plays offline. Only global leaderboards and optional rewarded ads require an internet connection.</p>
+          </details>
+          <details>
+            <summary data-zh="发现 Bug 有奖励吗？怎么联系开发者？">Is there a bug bounty? How do I report a bug?</summary>
+            <p>
+              <span data-zh="有！在游戏「设置 → 更多 → 反馈漏洞」复制你的玩家 ID 与诊断信息并发送邮件至">Yes! Open Settings &rarr; More &rarr; Report Bug in-game and email your Player ID and diagnostics to</span>
+              <a href="mailto:zrl0420@gmail.com?subject=Lumi%20Keepers%20Bug%20Report">zrl0420@gmail.com</a>.
+              <span data-zh="经确认的真实问题反馈将获得 +200 宝石专属礼包码！">Verified reports receive a personal +200 Gems gift code you can redeem right inside the game!</span>
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="wrap">
+        <img class="final-icon" src="lumi-keepers/icon-192.png" alt="Lumi Keepers app icon" width="96" height="96" loading="lazy">
+        <h2 data-zh="点亮秘境，守护小星灵露米！">Light the sanctuaries. Protect Lumi!</h2>
+        <p data-zh="40 关 · 5 大昼光世界 · 10 款武器 · 15 语言免费畅玩">40 Levels · 5 Sunlit Realms · 10 Weapons · Free in 15 Languages</p>
+        <div class="cta-row">
+          <a class="btn btn-store" href="https://apps.apple.com/app/id6847422657" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small data-zh="即将登陆">Download on the <span class="store-badge-note">Coming Soon</span></small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.lumikeepers" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small data-zh="即将登陆">Get it on <span class="store-badge-note">Coming Soon</span></small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Renlong Zhang &middot; Lumi Keepers / 守护露米</p>
+      <nav aria-label="Footer">
+        <a href="/lumi-keepers/privacy.html" data-zh="隐私政策">Privacy Policy</a>
+        <a href="mailto:zrl0420@gmail.com" data-zh="联系支持">Contact Support</a>
+        <a href="/" data-zh="开发者主页">Developer Home</a>
+      </nav>
+      <p class="fine" data-zh="Apple、App Store、Game Center 为 Apple Inc. 商标；Google Play 为 Google LLC 商标。">Apple, the App Store, and Game Center are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="data:," alt="">
+  </dialog>
+
+  <script src="lumi-keepers/site.js"></script>
+</body>
+</html>
