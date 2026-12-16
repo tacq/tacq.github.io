@@ -7,7 +7,7 @@
         content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Lumi Keepers — Sunlit 2.5D Fantasy Tower Defense | 守护露米</title>
-  <meta name="description" content="Lumi Keepers (守护露米) is a cozy sunlit 2.5D isometric fantasy tower defense for iOS and Android. Protect baby star Lumi across 5 luminous realms, 40 handcrafted levels, 10 realm weapons, 10 Resonance combos, and endless Gloom Tide.">
+  <meta name="description" content="Lumi Keepers (守护露米) is a cozy sunlit 2.5D isometric fantasy tower defense for iOS and Android. Protect baby star Lumi across 5 luminous realms, 40 handcrafted levels, 5 unique realm bosses, 30+ native Gloomling species, 10 realm weapons, 10 Resonance combos, and endless Gloom Tide.">
   <meta name="theme-color" content="#0d9488">
   <link rel="canonical" href="https://tacq.github.io/games/lumi-keepers.html">
   <link rel="icon" type="image/png" href="lumi-keepers/favicon-64.png">
@@ -54,8 +54,8 @@
           <p class="kicker" data-zh="2.5D 治愈奇幻塔防 · iOS &amp; ANDROID">Sunlit 2.5D Fantasy Tower Defense · iOS &amp; Android</p>
           <h1 class="hero-title">Lumi <span>Keepers</span></h1>
           <p class="tagline" data-zh="一颗落入秘境的小星灵，等你唤醒五大世界守护她。">A baby star fell into a sunlit sanctuary. Awaken five realms to protect her.</p>
-          <p class="lede" data-zh="在浮空秘境岛屿上构筑星辉防线：10 种各具特色的奇幻圣物武器、10 种相邻共鸣连携、40 道精心设计的关卡与无尽「幽潮」模式。15 种语言免费畅玩，支持离线游玩与全球排行榜。">
-            Build tactical starlight defenses across lush 2.5D floating islands. Master 10 original realm weapons, trigger 10 adjacency Resonance combos, unleash Starfall &amp; Sunburst ultimates, and hold the line across 40 handcrafted levels and endless Gloom Tide.
+          <p class="lede" data-zh="在浮空秘境岛屿上构筑星辉防线：10 种各具特色的奇幻圣物武器、10 种相邻共鸣连携、5 位独特秘境首领与 30 多种原生幽影怪、40 道精心设计的关卡与无尽「幽潮」模式。15 种语言免费畅玩，支持离线游玩与全球排行榜。">
+            Build tactical starlight defenses across lush 2.5D floating islands. Master 10 original realm weapons, trigger 10 adjacency Resonance combos, unleash Starfall &amp; Sunburst ultimates, outwit 5 unique realm bosses and 30+ native Gloomlings, and hold the line across 40 handcrafted levels and endless Gloom Tide.
           </p>
           <div class="cta-row" id="download">
             <a class="btn btn-store" href="https://apps.apple.com/app/id6847422657" target="_blank" rel="noopener noreferrer">
@@ -340,70 +340,95 @@
     <section class="section" id="enemies">
       <div class="wrap">
         <header class="section-head">
-          <p class="eyebrow" data-zh="幽影怪图鉴与词缀">Gloomlings &amp; Bosses</p>
-          <h2 data-zh="7 类特色幽影怪 + 3 种高难词缀">Seven Gloomling classes &amp; three tactical affixes</h2>
-          <p data-zh="后期关卡更有「迅捷」、「重甲」、「再生」三大词缀加持，考验你的武器搭配与集火时机。">
-            Later realms add Swift, Armored, and Regenerating affixes — every enemy rewards a clear tactical counter.
+          <p class="eyebrow" data-zh="幽影怪图鉴与首领">Gloomlings &amp; Bosses</p>
+          <h2 data-zh="5 位独特首领 · 每个秘境都有原生幽影怪">5 unique bosses · every realm has its own Gloomlings</h2>
+          <p data-zh="每个秘境都有自己的首领和一整套原生幽影怪：丛林、沙丘、雪峰与深海的怪物外形各异，但都保留了熟悉的克制关系，并各自带来一种全新机制。">
+            Each realm brings its own boss and a full cast of native Gloomlings — jungle, dune, frost and deep-sea creatures that keep the familiar counters, plus one brand-new mechanic per realm.
           </p>
         </header>
         <div class="unit-grid">
           <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-puff.png" alt="Puff Gloomling" loading="lazy"></div>
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/b-galecrown.png" alt="Galecrown, boss of Skyreach" loading="lazy"></div>
             <div class="unit-info">
-              <h3 data-zh="噗噗怪 · Puff">Puff</h3>
-              <div class="unit-meta" data-zh="地面 · 集群先锋">Ground · Swarm</div>
-              <p data-zh="最常见的调皮幽影怪，成群结队冲向露米。">Hungry, squishy frontline swarmers that test steady DPS.</p>
+              <h3 data-zh="风冠兽 · Galecrown">Galecrown</h3>
+              <div class="unit-meta" data-zh="天空之境首领 · 悬浮 · 乘风冲刺 + 闪电">Skyreach Boss · Floats · Gust Dash + Lightning</div>
+              <p data-zh="风暴云化成的巨兽。它会乘风冲刺，闪电会让最近的塔沉默。">A storm-cloud beast. It gust-dashes ahead and its lightning silences the nearest tower.</p>
             </div>
           </article>
           <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-zipper.png" alt="Zipper Gloomling" loading="lazy"></div>
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/b-thornmother.png" alt="Thornmother, boss of Wildroot Jungle" loading="lazy"></div>
             <div class="unit-info">
-              <h3 data-zh="疾影怪 · Zipper">Zipper</h3>
-              <div class="unit-meta" data-zh="地面 · 爆发冲刺">Ground · Dash Speedster</div>
-              <p data-zh="移动极快且会周期性加速冲刺，用冰霜百合减速最有效。">Blazing fast with periodic dash bursts — slow it with Frost Lily.</p>
+              <h3 data-zh="荆棘母树 · Thornmother">Thornmother</h3>
+              <div class="unit-meta" data-zh="野根丛林首领 · 扎根 · 树皮护盾 · 播种">Wildroot Jungle Boss · Roots in place · Bark Shield · Seeds</div>
+              <p data-zh="会走路的丛林巨树。她躲在树皮护盾后扎根，播种出新的苔藓怪。打破护盾！">A walking jungle tree. She roots in place behind a bark shield and seeds new Mosslings. Burst the shield!</p>
             </div>
           </article>
           <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-shellback.png" alt="Shellback Gloomling" loading="lazy"></div>
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/b-dune_tyrant.png" alt="Dune Tyrant, boss of Sunscorch Dunes" loading="lazy"></div>
             <div class="unit-info">
-              <h3 data-zh="石壳怪 · Shellback">Shellback</h3>
-              <div class="unit-meta" data-zh="地面 · 50% 物理护甲">Ground · Heavy Armor</div>
-              <p data-zh="厚重石壳减免一半物理伤害，受伤时还会缩壳！用萤铃、聚光棱镜或毒刺克制。">Stone plates halve physical shots; counter with Zapper, Sunbeam, or Cactus.</p>
+              <h3 data-zh="沙丘暴君 · Dune Tyrant">Dune Tyrant</h3>
+              <div class="unit-meta" data-zh="烈日沙丘首领 · 钻地 · 地下疾行 · 破土震晕">Sunscorch Dunes Boss · Burrows · Races underground · Quake</div>
+              <p data-zh="沙中巨龙。它钻进地下躲开攻击、向前疾驰，再破土而出震晕附近的塔。">A sand wyrm. It burrows out of reach, races ahead, then bursts out and stuns towers nearby.</p>
             </div>
           </article>
           <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-jellop.png" alt="Jellop Gloomling" loading="lazy"></div>
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/b-rime_colossus.png" alt="Rime Colossus, boss of Frostpeak" loading="lazy"></div>
             <div class="unit-info">
-              <h3 data-zh="果冻怪 · Jellop">Jellop</h3>
-              <div class="unit-meta" data-zh="地面 · 净化后一分为二">Ground · Splits on Defeat</div>
-              <p data-zh="被击败时会分裂成两只敏捷小果冻，用炽焰葫芦溅射一网打尽。">Splits into two speedy Jellets — Ember Gourd splash clears both.</p>
+              <h3 data-zh="霜甲巨像 · Rime Colossus">Rime Colossus</h3>
+              <div class="unit-meta" data-zh="霜峰首领 · 冰川铠甲 · 寒冰吐息 · 狂暴">Frostpeak Boss · Glacier Armor · Frost Breath · Enrage</div>
+              <p data-zh="身披冰川铠甲的冰霜巨人。寒冰吐息会冻结塔，铠甲破碎后它会发起冲锋。">An ice giant in glacier armor. Its frost breath freezes towers; it charges once the armor breaks.</p>
             </div>
           </article>
           <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-flitter.png" alt="Flitter Gloomling" loading="lazy"></div>
+            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/b-maw.png" alt="Mother Maw, boss of Coral Deep" loading="lazy"></div>
             <div class="unit-info">
-              <h3 data-zh="暗翼蛾 · Flitter">Flitter</h3>
-              <div class="unit-meta" data-zh="飞行 · 免疫纯地面炮塔">Flying · Air Unit</div>
-              <p data-zh="凌空飞过防线！葫芦炮与锚炮无法命中，务必搭配对空火力。">Hovers over ground-only blasts — mix in Blasters, Zappers, or Pinwheels.</p>
-            </div>
-          </article>
-          <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-wisp.png" alt="Wisp Gloomling" loading="lazy"></div>
-            <div class="unit-info">
-              <h3 data-zh="护盾幽火 · Wisp">Wisp</h3>
-              <div class="unit-meta" data-zh="辅助 · 为同伴套盾">Support · AoE Shielder</div>
-              <p data-zh="周期性为周围幽影怪施加光盾，点击它手动集火优先清除！">Shields nearby allies — tap it to focus fire first.</p>
-            </div>
-          </article>
-          <article class="unit-card">
-            <div class="unit-art unit-art-enemy"><img src="lumi-keepers/e-maw.png" alt="Mother Maw Boss" loading="lazy"></div>
-            <div class="unit-info">
-              <h3 data-zh="巨口母皇 · Mother Maw">Mother Maw</h3>
-              <div class="unit-meta" data-zh="区域首领 · 沉默冲击波">Realm Boss · Hush Pulse</div>
-              <p data-zh="盘踞在每座秘境终点的巨型首领，释放「静默波」暂时封印炮塔，用烈阳大招唤醒全军！">Massive realm boss whose Hush Pulse silences towers — counter with Sunburst and Sun Lens!</p>
+              <h3 data-zh="噬影母后 · Mother Maw">Mother Maw</h3>
+              <div class="unit-meta" data-zh="珊瑚深渊首领 · 最终首领 · 寂静脉冲 · 墨影帷幕">Coral Deep Boss · Final Boss · Hush Pulse · Ink Veil</div>
+              <p data-zh="幽渊深处的饥饿化身。她的寂静脉冲会让塔沉默，血量低于一半时还会藏进墨影帷幕。">The hunger at the heart of the Hollow. Her Hush Pulse silences towers, and below half health she hides in an ink veil.</p>
             </div>
           </article>
         </div>
+        <h3 class="roster-title" data-zh="野根丛林的原生幽影怪">Native Gloomlings of Wildroot Jungle</h3>
+        <div class="roster-row">
+            <figure class="roster-cell" title="A moss-covered Gloomling of the jungle floor. Slow, but there are always more."><img src="lumi-keepers/n-mossling.png" alt="Mossling" loading="lazy"><figcaption data-zh="苔藓怪">Mossling</figcaption></figure>
+            <figure class="roster-cell" title="Sprints in bursts along the vines. Frost slows it down."><img src="lumi-keepers/n-vine_darter.png" alt="Vine Darter" loading="lazy"><figcaption data-zh="藤蔓蹿蹿">Vine Darter</figcaption></figure>
+            <figure class="roster-cell" title="Thick bark shell halves physical damage. Use Zapper, Frost or Sunbeam."><img src="lumi-keepers/n-bark_beetle.png" alt="Bark Beetle" loading="lazy"><figcaption data-zh="树皮甲虫">Bark Beetle</figcaption></figure>
+            <figure class="roster-cell" title="Bursts into two Sporelets when purified. Splash damage helps."><img src="lumi-keepers/n-spore_pod.png" alt="Spore Pod" loading="lazy"><figcaption data-zh="孢子球">Spore Pod</figcaption></figure>
+            <figure class="roster-cell" title="Flies on leaf wings! Mortars can't hit it."><img src="lumi-keepers/n-leaf_bat.png" alt="Leaf Bat" loading="lazy"><figcaption data-zh="叶翼蝠">Leaf Bat</figcaption></figure>
+            <figure class="roster-cell" title="Its glowing wings shield nearby Gloomlings. Tap it to focus fire."><img src="lumi-keepers/n-glow_moth.png" alt="Glow Moth" loading="lazy"><figcaption data-zh="荧光蛾">Glow Moth</figcaption></figure>
+            <figure class="roster-cell roster-sig" title="Shrugs off every slow and roots into the ground to heal. Burst it down fast."><img src="lumi-keepers/n-creeper.png" alt="Creeper" loading="lazy"><figcaption data-zh="蔓根怪">Creeper</figcaption></figure>
+        </div>
+        <h3 class="roster-title" data-zh="烈日沙丘的原生幽影怪">Native Gloomlings of Sunscorch Dunes</h3>
+        <div class="roster-row">
+            <figure class="roster-cell" title="A blob of packed desert sand. Simple, slow and endless."><img src="lumi-keepers/n-sand_puff.png" alt="Sand Puff" loading="lazy"><figcaption data-zh="沙团噗噗">Sand Puff</figcaption></figure>
+            <figure class="roster-cell" title="Kicks up dust as it dashes in bursts. Frost slows it down."><img src="lumi-keepers/n-dust_runner.png" alt="Dust Runner" loading="lazy"><figcaption data-zh="扬尘疾奔">Dust Runner</figcaption></figure>
+            <figure class="roster-cell" title="Its polished carapace halves physical damage. Use Zapper, Frost or Sunbeam."><img src="lumi-keepers/n-scarab_shell.png" alt="Scarab Shell" loading="lazy"><figcaption data-zh="圣甲虫">Scarab Shell</figcaption></figure>
+            <figure class="roster-cell" title="Splits into two Cactlets when purified. Splash damage helps."><img src="lumi-keepers/n-cactus_blob.png" alt="Cactus Blob" loading="lazy"><figcaption data-zh="仙人球怪">Cactus Blob</figcaption></figure>
+            <figure class="roster-cell" title="Soars over the dunes! Mortars can't hit it."><img src="lumi-keepers/n-dune_hawk.png" alt="Dune Hawk" loading="lazy"><figcaption data-zh="沙丘鹰">Dune Hawk</figcaption></figure>
+            <figure class="roster-cell" title="A heat-haze spirit that shields nearby Gloomlings. Tap it to focus fire."><img src="lumi-keepers/n-mirage_wisp.png" alt="Mirage Wisp" loading="lazy"><figcaption data-zh="蜃火灵">Mirage Wisp</figcaption></figure>
+            <figure class="roster-cell roster-sig" title="Dives underground every few seconds, where nothing can hit it. Poison keeps working on it."><img src="lumi-keepers/n-burrower.png" alt="Burrower" loading="lazy"><figcaption data-zh="钻地怪">Burrower</figcaption></figure>
+        </div>
+        <h3 class="roster-title" data-zh="霜峰的原生幽影怪">Native Gloomlings of Frostpeak</h3>
+        <div class="roster-row">
+            <figure class="roster-cell" title="A rolling blob of gloomy snow. Slow, but never alone."><img src="lumi-keepers/n-snowball.png" alt="Snowball" loading="lazy"><figcaption data-zh="雪球怪">Snowball</figcaption></figure>
+            <figure class="roster-cell" title="Slides in fast bursts across the ice. Frost slows it down."><img src="lumi-keepers/n-ice_skater.png" alt="Ice Skater" loading="lazy"><figcaption data-zh="溜冰怪">Ice Skater</figcaption></figure>
+            <figure class="roster-cell" title="A shell of glacier ice halves physical damage. Use Zapper, Frost or Sunbeam."><img src="lumi-keepers/n-glacier_turtle.png" alt="Glacier Turtle" loading="lazy"><figcaption data-zh="冰川龟">Glacier Turtle</figcaption></figure>
+            <figure class="roster-cell" title="Splits into two Slushlets when purified. Splash damage helps."><img src="lumi-keepers/n-slush_jelly.png" alt="Slush Jelly" loading="lazy"><figcaption data-zh="雪泥啫喱">Slush Jelly</figcaption></figure>
+            <figure class="roster-cell" title="Glides on frosty wings! Mortars can't hit it."><img src="lumi-keepers/n-snow_owl.png" alt="Snow Owl" loading="lazy"><figcaption data-zh="雪鸮">Snow Owl</figcaption></figure>
+            <figure class="roster-cell" title="An aurora ribbon that shields nearby Gloomlings. Tap it to focus fire."><img src="lumi-keepers/n-aurora_wisp.png" alt="Aurora Wisp" loading="lazy"><figcaption data-zh="极光灵">Aurora Wisp</figcaption></figure>
+            <figure class="roster-cell roster-sig" title="Bursts into freezing shards when purified, freezing nearby towers for a moment. Hit it from far away."><img src="lumi-keepers/n-frostbite.png" alt="Frostbite" loading="lazy"><figcaption data-zh="霜咬怪">Frostbite</figcaption></figure>
+        </div>
+        <h3 class="roster-title" data-zh="珊瑚深渊的原生幽影怪">Native Gloomlings of Coral Deep</h3>
+        <div class="roster-row">
+            <figure class="roster-cell" title="A puffed-up Gloomling of the deep. Slow and plentiful."><img src="lumi-keepers/n-bubble_puff.png" alt="Bubble Puff" loading="lazy"><figcaption data-zh="泡泡噗">Bubble Puff</figcaption></figure>
+            <figure class="roster-cell" title="Darts forward in quick bursts. Frost slows it down."><img src="lumi-keepers/n-dart_fish.png" alt="Dart Fish" loading="lazy"><figcaption data-zh="飞镖鱼">Dart Fish</figcaption></figure>
+            <figure class="roster-cell" title="A barnacled shell halves physical damage. Use Zapper, Frost or Sunbeam."><img src="lumi-keepers/n-crab_shell.png" alt="Crab Shell" loading="lazy"><figcaption data-zh="硬壳蟹">Crab Shell</figcaption></figure>
+            <figure class="roster-cell" title="Splits into two Jellings when purified. Splash damage helps."><img src="lumi-keepers/n-twin_jelly.png" alt="Twin Jelly" loading="lazy"><figcaption data-zh="双子水母">Twin Jelly</figcaption></figure>
+            <figure class="roster-cell" title="Glides above the trail! Mortars can't hit it."><img src="lumi-keepers/n-flying_ray.png" alt="Flying Ray" loading="lazy"><figcaption data-zh="飞鳐">Flying Ray</figcaption></figure>
+            <figure class="roster-cell" title="Its lure shields nearby Gloomlings. Tap it to focus fire."><img src="lumi-keepers/n-lantern_fish.png" alt="Lantern Fish" loading="lazy"><figcaption data-zh="灯笼鱼">Lantern Fish</figcaption></figure>
+            <figure class="roster-cell roster-sig" title="Squirts ink clouds that hide nearby Gloomlings from aimed shots. Splash and chain attacks still hit."><img src="lumi-keepers/n-ink_squid.png" alt="Ink Squid" loading="lazy"><figcaption data-zh="墨汁乌贼">Ink Squid</figcaption></figure>
+        </div>
+        <p class="roster-note" data-zh="天空之境保留原版幽影怪：噗噗怪、疾影怪、石壳怪、果冻怪、暗翼蛾与护盾幽火。后期关卡还会出现「迅捷」「重甲」「再生」词缀。">Skyreach keeps the original Gloomlings — Puff, Zipper, Shellback, Jellop, Flitter and Wisp. Later levels add Swift, Armored and Regenerating affixes.</p>
       </div>
     </section>
 

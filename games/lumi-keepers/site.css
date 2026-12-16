@@ -331,3 +331,12 @@ a:hover { text-decoration: underline; }
   .story-grid, .realm-grid { grid-template-columns: 1fr; }
   .stats-inner { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* realm rosters (native Gloomlings per chapter) */
+.roster-title { margin: 2.2rem 0 .8rem; font-size: 1.15rem; }
+.roster-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: .7rem; }
+.roster-cell { margin: 0; padding: .55rem .4rem .5rem; border-radius: 16px; background: radial-gradient(circle at 50% 60%, #ede9fe, #faf5ff); text-align: center; box-shadow: 0 4px 14px rgba(80, 50, 140, .10); }
+.roster-cell img { width: 100%; height: 88px; object-fit: contain; }
+.roster-cell figcaption { font-size: .8rem; font-weight: 700; margin-top: .3rem; color: #3b2a5c; }
+.roster-sig { outline: 2px solid #f59e0b; }
+.roster-note { margin-top: 1.4rem; color: #6b5a8a; font-size: .92rem; }
