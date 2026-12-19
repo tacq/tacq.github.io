@@ -62,4 +62,23 @@
       if (e.target === lb) lb.close();
     });
   }
+
+  // Click-to-play privacy-enhanced YouTube trailer embed
+  var trailerTrigger = document.getElementById("trailer-trigger");
+  var trailerBox = document.getElementById("trailer-box");
+  if (trailerTrigger && trailerBox) {
+    trailerTrigger.addEventListener("click", function () {
+      var vid = trailerTrigger.getAttribute("data-yt-id");
+      if (!vid) return;
+      var iframe = document.createElement("iframe");
+      iframe.className = "trailer-frame";
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(vid) + "?autoplay=1&rel=0";
+      iframe.title = "Lumi Keepers: Tower Defense — Official 4K Trailer";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+      trailerBox.textContent = "";
+      trailerBox.appendChild(iframe);
+    });
+  }
 })();
