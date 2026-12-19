@@ -22,17 +22,17 @@
       sections.released.classList.remove('is-hidden');
       sections.trailers.classList.remove('is-hidden');
       sections.upcoming.classList.remove('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 10 games (4 out now · 6 in development)';
+      if (filterMeta) filterMeta.textContent = 'Showing 10 games (5 out now · 5 in development)';
     } else if (mode === 'released') {
       sections.released.classList.remove('is-hidden');
       sections.trailers.classList.remove('is-hidden');
       sections.upcoming.classList.add('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 4 released games on iOS & Android';
+      if (filterMeta) filterMeta.textContent = 'Showing 5 released games on iOS & Android';
     } else if (mode === 'upcoming') {
       sections.released.classList.add('is-hidden');
       sections.trailers.classList.add('is-hidden');
       sections.upcoming.classList.remove('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 6 upcoming games in development';
+      if (filterMeta) filterMeta.textContent = 'Showing 5 upcoming games in development';
     }
   }
 
