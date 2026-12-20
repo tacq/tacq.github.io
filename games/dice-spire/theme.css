@@ -1,0 +1,28 @@
+/* DiceSpire — moonlit stone tower, engraved gold dice, arcane blue runes */
+body{
+  --bg:#0f1424;--bg2:#171e35;--ink:#ece6d6;--muted:#a3a8bd;--accent:#e0b04a;--accent2:#6fb7ff;
+  --card:#161d33;--card-ink:#ece6d6;--line:rgba(224,176,74,.25);--radius:12px;
+  --font-head:"Trajan Pro","Copperplate","Hoefler Text",Georgia,serif;--font-body:"Avenir Next",system-ui,sans-serif;
+  --btn-ink:#0f1424;--fx1:#6fb7ff;--fx2:#e0b04a;--fx3:#b9d8ff;--frame-border:5px solid #2a3352;--frame-r:16px;
+  --hero-filter:blur(0) brightness(.7);--hero-op:.8;
+  background:radial-gradient(600px 400px at 85% 10%,rgba(111,183,255,.14),transparent 70%),linear-gradient(rgba(255,255,255,.02) 2px,transparent 2px) 0 0/60px 30px,#0f1424
+}
+.hero-copy h1{text-transform:uppercase;letter-spacing:.08em;color:#f4e2b0;text-shadow:0 0 24px rgba(224,176,74,.35)}
+.gp-hero::before{content:"";position:absolute;z-index:1;right:8%;top:16%;width:340px;height:340px;border-radius:50%;border:2px solid rgba(111,183,255,.25);box-shadow:0 0 0 30px rgba(111,183,255,.04),inset 0 0 60px rgba(111,183,255,.15);animation:orbit 40s linear infinite;pointer-events:none}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.art-card{--art-border:3px solid #e0b04a;border-radius:16px}
+.feat{border:1px solid #2a3352;background:linear-gradient(160deg,#1b2440,#131a2e)}
+.feat .fi{background:#0f1424;border:2px solid #e0b04a;border-radius:12px;transform:rotate(45deg)}
+.feat .fi>*{transform:rotate(-45deg)}
+.btn-main{border-radius:6px;text-transform:uppercase;letter-spacing:.1em}
+/* toy: dice tray */
+.toy{background:radial-gradient(circle at 50% 0%,#24305a,#131a2e);border:2px solid #e0b04a}
+.tw-foe{font:700 1.05rem var(--font-head);padding:12px 16px;border-radius:10px;background:rgba(0,0,0,.3);border:1px solid #2a3352;margin-bottom:16px}
+.tw-dice{display:flex;gap:16px;justify-content:center}
+.tw-die{width:86px;height:86px;border-radius:18px;border:3px solid #e0b04a;background:linear-gradient(145deg,#f4e2b0,#c99a3a);color:#1b1408;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 0 #7a5a1c;transition:transform .2s}
+.tw-die .g{font-size:1.8rem;line-height:1}.tw-die .v{font:900 1.2rem var(--font-head)}
+.tw-die.lock{border-color:#6fb7ff;box-shadow:0 0 0 4px rgba(111,183,255,.5),0 8px 0 #7a5a1c;transform:translateY(-6px)}
+.tw-die.roll{animation:roll .5s}
+@keyframes roll{0%{transform:rotate(0) scale(.8)}60%{transform:rotate(300deg) scale(1.1)}100%{transform:rotate(360deg)}}
+.toy .tw-row{justify-content:center}
+.toy .tw-msg{text-align:center}

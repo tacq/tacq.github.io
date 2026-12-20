@@ -1,0 +1,34 @@
+/* Whisker Café — sunlit cat bakery: cream, latte, rose, warm wood counter */
+body{
+  --bg:#fbf3e7;--bg2:#f3e3cc;--ink:#4a3022;--muted:#8a6a55;--accent:#c8734a;--accent2:#e48aa0;
+  --card:#fffaf2;--card-ink:#4a3022;--line:rgba(140,95,60,.2);--radius:24px;
+  --font-head:"Cochin","Baskerville","Hoefler Text",Georgia,serif;--font-body:"Avenir Next",ui-rounded,system-ui,sans-serif;
+  --btn-ink:#fff;--fx1:#ffffff;--fx2:#f3e3cc;--fx3:#ffe8d2;--shadow:0 18px 40px rgba(110,70,40,.18);
+  --hero-overlay:linear-gradient(90deg,#fbf3e7 10%,rgba(251,243,231,.8) 52%,rgba(251,243,231,.2));--hero-fade:linear-gradient(180deg,transparent 60%,#fbf3e7);--hero-op:.9;--hero-filter:blur(2px);
+  --frame-border:7px solid #fff;--frame-r:30px;
+  background:radial-gradient(circle at 0 0,#fff 0 2px,transparent 3px) 0 0/26px 26px,#fbf3e7
+}
+.gp-nav.scrolled{background:rgba(251,243,231,.9)}
+.hero-copy h1{color:#6f4a32;font-style:italic}
+.hero-copy h1::before{content:"☕";font-style:normal;display:inline-block;margin-right:10px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(6deg)}}
+.st.soon{background:#fde9c9;color:#a76a00}.st.live{background:#dff5e3;color:#2f8a46}
+.pills li{background:#fff}
+.store{background:#4a3022}.store.soon{background:#fff;color:#4a3022;border-color:#e2c7a8}
+.btn-ghost{color:var(--ink)}
+.art-card{border-radius:30px;--art-border:8px solid #fff}
+.feat{border:0;box-shadow:0 10px 0 #ead6bd,var(--shadow)}
+.feat::before{content:"";position:absolute;top:-14px;left:50%;margin-left:-26px;width:52px;height:20px;border-radius:30px 30px 0 0;background:inherit}
+.feat .fi{border-radius:50%;background:#fbe3d3}
+.panel,.num{background:#fffaf2}
+.lightbox{background:rgba(74,48,34,.92)}
+/* toy: bakery counter */
+.toy{background:linear-gradient(#c99567,#a87447);border:0;border-radius:24px;color:#fff;box-shadow:inset 0 8px 0 #dcae82,var(--shadow)}
+.tw-ladder{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tw-rung{font-size:1.5rem;background:rgba(255,255,255,.2);border-radius:50%;width:44px;height:44px;display:grid;place-items:center;opacity:.45;transition:all .3s}
+.tw-rung.lit{opacity:1;background:#fff;transform:translateY(-3px)}
+.tw-merge{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:12px;border-radius:16px;background:repeating-linear-gradient(90deg,#8d5f3a 0 2px,#9c6a42 2px 60px);min-height:140px;align-content:start}
+.tw-piece{aspect-ratio:1;border-radius:14px;border:0;background:#fffaf2;font-size:1.8rem;cursor:pointer;box-shadow:0 4px 0 #d9c2a6;transition:transform .2s}
+.tw-piece:hover{transform:translateY(-3px)}
+.tw-piece.sel{outline:3px solid #e48aa0}
+.toy .tw-btn{background:#fff;color:#6f4a32}

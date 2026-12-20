@@ -665,3 +665,6 @@ a:hover { text-decoration: underline; }
   .deck-viewport { height: 236px; }
   .deck-mech-img { max-height: 210px; }
 }
+
+.btn-store.is-soon { opacity: .72; border-style: dashed; cursor: default; }
+.btn-store.is-soon:hover { border-color: inherit; transform: none; }

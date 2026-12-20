@@ -1,0 +1,37 @@
+/* Echoes of Evidence — rain-soaked noir study: lamplight amber, case-file paper, typewriter ink */
+body{
+  --bg:#0c0f13;--bg2:#151a20;--ink:#efe6d2;--muted:#a99f8c;--accent:#e7a93b;--accent2:#f2cf8a;
+  --card:#efe6d2;--card-ink:#2a2219;--line:rgba(239,230,210,.14);--radius:6px;
+  --font-head:"Didot","Bodoni 72",Georgia,"Times New Roman",serif;--font-body:"Iowan Old Style",Georgia,serif;
+  --btn-ink:#1a1209;--fx1:#9fb3c8;--fx2:#c9d6e3;--fx3:#e7a93b;
+  --hero-filter:blur(0) saturate(.9) brightness(.75);--hero-op:.9;--frame-border:8px solid #1b1612;--frame-r:10px;
+  background:radial-gradient(1200px 600px at 80% -10%,rgba(231,169,59,.12),transparent 60%),#0c0f13
+}
+.mono,.kicker,.hero-copy .eyebrow,.st,.spec dt{font-family:"American Typewriter","Courier New",monospace!important}
+.hero-copy h1{font-weight:400;letter-spacing:.02em;text-shadow:0 0 30px rgba(231,169,59,.25)}
+.hero-copy .tagline{font-style:italic}
+.gp-hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 72% 40%,rgba(255,196,99,.22),transparent 35%);mix-blend-mode:screen;animation:lamp 6s ease-in-out infinite;pointer-events:none}
+@keyframes lamp{0%,100%{opacity:.9}47%{opacity:1}50%{opacity:.6}53%{opacity:1}}
+.art-card{--art-border:10px solid #efe6d2;border-radius:4px;transform:rotate(-2deg) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.art-card::before{content:"EXHIBIT A";position:absolute;top:14px;right:-34px;z-index:3;background:#b3261e;color:#fff;font:700 .72rem "Courier New",monospace;letter-spacing:.2em;padding:5px 40px;transform:rotate(35deg)}
+.feat{background:#efe6d2 repeating-linear-gradient(transparent 0 27px,rgba(42,34,25,.08) 27px 28px);box-shadow:4px 6px 0 rgba(0,0,0,.35)}
+.feat::before{content:"";position:absolute;top:-10px;left:24px;width:16px;height:38px;border:3px solid #8a8f96;border-radius:8px;border-bottom-color:transparent}
+.feat:nth-child(odd){rotate:-.6deg}.feat:nth-child(even){rotate:.7deg}
+.feat .fi{background:rgba(42,34,25,.08)}
+.panel{background:#151a20;color:var(--ink);border-color:rgba(231,169,59,.25)}
+.faq details p{color:var(--muted)}
+.btn-main{border-radius:4px;letter-spacing:.06em;text-transform:uppercase;font-family:"Courier New",monospace}
+.num{background:transparent;border:1px dashed rgba(231,169,59,.4)}
+/* toy: case board */
+.toy{background:linear-gradient(#4a3524,#3a2a1c);border:10px solid #2a1e14;color:#efe6d2}
+.tw-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tw-case{position:relative;text-align:left;background:#efe6d2;color:#2a2219;border:0;border-radius:3px;padding:16px 14px 14px;cursor:pointer;box-shadow:3px 5px 0 rgba(0,0,0,.35);transition:transform .2s;font-family:Georgia,serif}
+.tw-case:hover{transform:translateY(-3px) rotate(-.5deg)}
+.tw-case::before{content:"";position:absolute;top:-6px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#b3261e;box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.tw-case-k{display:inline-block;font:700 .66rem "Courier New",monospace;letter-spacing:.16em;padding:2px 7px;border:1px solid currentColor;border-radius:2px;margin-bottom:6px;opacity:.7}
+.tw-case strong{display:block;font-size:1rem}
+.tw-case-b{display:block;font-size:.88rem;margin-top:4px;line-height:1.45}
+.tw-case.caught{outline:4px solid #b3261e}
+.tw-stamp{position:absolute;right:18px;top:14px;font:900 1.3rem "Courier New",monospace;color:#b3261e;border:5px solid #b3261e;padding:6px 16px;transform:rotate(-14deg) scale(2.4);opacity:0;transition:transform .4s cubic-bezier(.3,1.5,.5,1),opacity .2s;pointer-events:none;mix-blend-mode:multiply;background:rgba(239,230,210,.85)}
+.solved .tw-stamp{opacity:1;transform:rotate(-14deg) scale(1)}
+@media (max-width:600px){.tw-cards{grid-template-columns:1fr}}

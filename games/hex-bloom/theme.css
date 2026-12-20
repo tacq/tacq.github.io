@@ -1,0 +1,24 @@
+/* HexaBloom — zen koi-pond garden: jade, moss, glazed ceramic petals, honeycomb */
+body{
+  --bg:#0f2219;--bg2:#163126;--ink:#eef6ee;--muted:#a7c4b2;--accent:#6fd3a8;--accent2:#f5a8c0;
+  --card:rgba(255,255,255,.06);--card-ink:#eef6ee;--line:rgba(111,211,168,.24);--radius:20px;
+  --font-head:"Avenir Next","Optima",ui-rounded,system-ui,sans-serif;
+  --btn-ink:#0f2219;--fx1:#f5a8c0;--fx2:#ffd9e4;--fx3:#a8e6c9;--frame-border:6px solid #24463a;--frame-r:28px;
+  --hero-filter:blur(1px) brightness(.8);--hero-op:.7;
+  background:radial-gradient(circle at 80% 0%,rgba(111,211,168,.15),transparent 50%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66zm0 34L0 84V50l28 16 28-16v34L28 100z' fill='none' stroke='%236fd3a8' stroke-opacity='.06'/%3E%3C/svg%3E"),#0f2219
+}
+.hero-copy h1{font-family:"Optima",var(--font-head);font-weight:700;letter-spacing:.04em;color:#f0fff6}
+.hero-copy h1 em{font-style:normal;color:#f5a8c0}
+.art-card{border-radius:28px;--art-border:3px solid #6fd3a8}
+.feat .fi{clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);border-radius:0;background:linear-gradient(135deg,#6fd3a8,#3f9f7c)}
+.feat:nth-child(2) .fi{background:linear-gradient(135deg,#f5a8c0,#d97494)}
+.feat:nth-child(3) .fi{background:linear-gradient(135deg,#8fc7ff,#5a8fd6)}
+.feat:nth-child(4) .fi{background:linear-gradient(135deg,#ffe08a,#e0b040)}
+/* toy: petal stacks */
+.toy{background:radial-gradient(circle at 50% 30%,#1e4636,#11271d);border:2px solid #24463a}
+.tw-ladder{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tw-rung{font-size:1.4rem;opacity:.35;transition:all .3s}.tw-rung.lit{opacity:1;transform:scale(1.2)}
+.tw-merge{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:14px;min-height:140px;align-content:start}
+.tw-piece{aspect-ratio:1;border:0;cursor:pointer;font-size:1.6rem;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);background:linear-gradient(135deg,#e8f5ee,#a9d8c2);transition:transform .2s}
+.tw-piece.t1{background:linear-gradient(135deg,#ffe0ea,#f5a8c0)}.tw-piece.t2{background:linear-gradient(135deg,#dbeaff,#8fc7ff)}.tw-piece.t3{background:linear-gradient(135deg,#fff3c6,#ffd166)}.tw-piece.t4{background:linear-gradient(135deg,#ffffff,#f5a8c0)}
+.tw-piece.sel{transform:scale(1.12);filter:drop-shadow(0 0 8px #fff)}

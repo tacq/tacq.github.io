@@ -1,130 +1,98 @@
-/* TACQ Games — Filter tabs & Screenshot Lightbox (CSP-safe external script) */
+/* TACQ Games hub — spotlight carousel, search & filters, hover video previews, YouTube modal (CSP-safe) */
 (function () {
   'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Filter Tabs ---------- */
-  const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
-  const filterMeta = document.getElementById('filter-meta');
-  const sections = {
-    released: document.getElementById('out-now'),
-    trailers: document.getElementById('trailers'),
-    upcoming: document.getElementById('in-development')
+  /* ---------- spotlight carousel ---------- */
+  var spot = $('.spotlight');
+  if (spot) {
+    var slides = $$('.spot', spot), dots = $$('.spot-dot', spot), cur = 0, timer = null, MS = 7000;
+    spot.style.setProperty('--spot-ms', MS + 'ms');
+    var restart = function () { clearTimeout(timer); if (!reduce && !spot.classList.contains('paused')) timer = setTimeout(function () { go(cur + 1); }, MS); };
+    var go = function (i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function (s, j) { s.classList.toggle('on', j === cur); s.setAttribute('aria-hidden', j === cur ? 'false' : 'true'); if ('inert' in s) s.inert = j !== cur; });
+      dots.forEach(function (d, j) { d.classList.toggle('on', j === cur); var bar = d.firstChild; if (bar) { bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; } });
+      restart();
+    };
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+    spot.addEventListener('mouseenter', function () { spot.classList.add('paused'); clearTimeout(timer); });
+    spot.addEventListener('mouseleave', function () { spot.classList.remove('paused'); restart(); });
+    var sx = null;
+    spot.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    spot.addEventListener('touchend', function (e) { if (sx == null) return; var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1)); sx = null; });
+    document.addEventListener('keydown', function (e) {
+      if (document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+      var r = spot.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+      if (e.key === 'ArrowRight') go(cur + 1); if (e.key === 'ArrowLeft') go(cur - 1);
+    });
+    go(0);
+  }
+
+  /* ---------- library filters ---------- */
+  var cards = $$('.gcard'), q = $('#q'), result = $('#result'), empty = $('#empty');
+  var state = { status: 'all', platform: null, genre: null, text: '' };
+  var apply = function () {
+    var n = 0;
+    cards.forEach(function (c) {
+      var ok = (state.status === 'all' || c.dataset.status === state.status) &&
+        (!state.platform || (' ' + c.dataset.platforms + ' ').indexOf(' ' + state.platform + ' ') > -1) &&
+        (!state.genre || c.dataset.genre === state.genre) &&
+        (!state.text || c.dataset.name.indexOf(state.text) > -1);
+      c.classList.toggle('hide', !ok); if (ok) { n++; c.classList.add('in'); }
+    });
+    var bits = [];
+    if (state.status !== 'all') bits.push({ live: 'out now', soon: 'coming soon', dev: 'in development' }[state.status]);
+    if (state.platform) bits.push('live on ' + (state.platform === 'ios' ? 'iOS' : 'Android'));
+    if (state.genre) bits.push(state.genre);
+    if (state.text) bits.push('matching “' + state.text + '”');
+    result.textContent = 'Showing ' + n + ' of ' + cards.length + ' games' + (bits.length ? ' · ' + bits.join(' · ') : '');
+    empty.hidden = n > 0;
   };
-
-  function applyFilter(mode) {
-    filterTabs.forEach(function (btn) {
-      const active = btn.dataset.filter === mode;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-
-    if (mode === 'all') {
-      sections.released.classList.remove('is-hidden');
-      sections.trailers.classList.remove('is-hidden');
-      sections.upcoming.classList.remove('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 10 games (5 out now · 5 in development)';
-    } else if (mode === 'released') {
-      sections.released.classList.remove('is-hidden');
-      sections.trailers.classList.remove('is-hidden');
-      sections.upcoming.classList.add('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 5 released games on iOS & Android';
-    } else if (mode === 'upcoming') {
-      sections.released.classList.add('is-hidden');
-      sections.trailers.classList.add('is-hidden');
-      sections.upcoming.classList.remove('is-hidden');
-      if (filterMeta) filterMeta.textContent = 'Showing 5 upcoming games in development';
-    }
-  }
-
-  filterTabs.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      applyFilter(btn.dataset.filter || 'all');
-    });
-  });
-
-  /* ---------- Screenshot Lightbox ---------- */
-  const lightbox = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lb-img');
-  const lbGame = document.getElementById('lb-game');
-  const lbCaption = document.getElementById('lb-caption');
-  const lbCount = document.getElementById('lb-count');
-  const lbClose = document.getElementById('lb-close');
-  const lbPrev = document.getElementById('lb-prev');
-  const lbNext = document.getElementById('lb-next');
-
-  let gallery = [];
-  let currentIndex = 0;
-  let lastTrigger = null;
-
-  function renderLightbox() {
-    if (!gallery.length) return;
-    const item = gallery[currentIndex];
-    lbImg.src = item.src;
-    lbImg.alt = item.caption || item.game;
-    lbGame.textContent = item.game;
-    lbCaption.textContent = item.caption;
-    lbCount.textContent = (currentIndex + 1) + ' / ' + gallery.length;
-  }
-
-  function openLightbox(groupName, index, trigger) {
-    const triggers = Array.from(document.querySelectorAll('[data-gallery="' + groupName + '"]'));
-    gallery = triggers.map(function (el) {
-      const img = el.querySelector('img');
-      return {
-        src: el.dataset.full || (img ? img.getAttribute('src') : ''),
-        game: el.dataset.game || '',
-        caption: el.dataset.caption || (img ? img.getAttribute('alt') : '')
-      };
-    });
-    currentIndex = Math.max(0, Math.min(index, gallery.length - 1));
-    lastTrigger = trigger || null;
-    renderLightbox();
-    lightbox.hidden = false;
-    document.body.style.overflow = 'hidden';
-    if (lbClose) lbClose.focus();
-  }
-
-  function closeLightbox() {
-    if (lightbox.hidden) return;
-    lightbox.hidden = true;
-    document.body.style.overflow = '';
-    if (lastTrigger && typeof lastTrigger.focus === 'function') {
-      lastTrigger.focus();
-    }
-  }
-
-  function stepLightbox(delta) {
-    if (!gallery.length) return;
-    currentIndex = (currentIndex + delta + gallery.length) % gallery.length;
-    renderLightbox();
-  }
-
-  document.querySelectorAll('[data-gallery]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      const group = btn.dataset.gallery;
-      const peers = Array.from(document.querySelectorAll('[data-gallery="' + group + '"]'));
-      openLightbox(group, peers.indexOf(btn), btn);
-    });
-  });
-
-  if (lbClose) lbClose.addEventListener('click', closeLightbox);
-  if (lbPrev) lbPrev.addEventListener('click', function () { stepLightbox(-1); });
-  if (lbNext) lbNext.addEventListener('click', function () { stepLightbox(1); });
-
-  if (lightbox) {
-    lightbox.addEventListener('click', function (ev) {
-      if (ev.target === lightbox) closeLightbox();
+  var setPressed = function (group, btn) { group.forEach(function (b) { var on = b === btn; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  var stBtns = $$('.chip[data-status]'), plBtns = $$('.chip[data-platform]'), geBtns = $$('.chip[data-genre]');
+  stBtns.forEach(function (b) { b.addEventListener('click', function () { state.status = b.dataset.status; setPressed(stBtns, b); apply(); }); });
+  plBtns.forEach(function (b) { b.addEventListener('click', function () { var same = state.platform === b.dataset.platform; state.platform = same ? null : b.dataset.platform; setPressed(plBtns, same ? null : b); apply(); }); });
+  geBtns.forEach(function (b) { b.addEventListener('click', function () { var same = state.genre === b.dataset.genre; state.genre = same ? null : b.dataset.genre; setPressed(geBtns, same ? null : b); apply(); }); });
+  if (q) {
+    q.addEventListener('input', function () { state.text = q.value.trim().toLowerCase(); apply(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
+      if (e.key === 'Escape' && document.activeElement === q) { q.value = ''; state.text = ''; apply(); q.blur(); }
     });
   }
 
-  document.addEventListener('keydown', function (ev) {
-    if (!lightbox || lightbox.hidden) return;
-    if (ev.key === 'Escape') closeLightbox();
-    else if (ev.key === 'ArrowLeft') stepLightbox(-1);
-    else if (ev.key === 'ArrowRight') stepLightbox(1);
-  });
+  /* ---------- hover video previews (local trailers only) ---------- */
+  if (!reduce && window.matchMedia('(hover: hover)').matches) {
+    $$('.gcard[data-preview]').forEach(function (c) {
+      var art = $('.gc-art', c), v = null, t = null;
+      c.addEventListener('mouseenter', function () {
+        t = setTimeout(function () {
+          if (!v) { v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none'; v.src = c.dataset.preview; v.setAttribute('aria-hidden', 'true'); art.appendChild(v); }
+          var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('playing'); }).catch(function () {});
+        }, 350);
+      });
+      c.addEventListener('mouseleave', function () { clearTimeout(t); if (v) { v.pause(); v.classList.remove('playing'); } });
+    });
+  }
 
-  /* ---------- Footer Year ---------- */
-  const yearEl = document.getElementById('footer-year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  /* ---------- YouTube modal ---------- */
+  var modal = $('#vmodal'), frame = $('#vframe'), box = modal && $('.vbox', modal), last = null;
+  var open = function (id, vertical, from) {
+    last = from; box.classList.toggle('vertical', !!vertical);
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    f.title = 'YouTube video player'; f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'; f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.innerHTML = ''; frame.appendChild(f); modal.hidden = false; document.body.classList.add('modal-open'); $('.vclose', modal).focus();
+  };
+  var close = function () { modal.hidden = true; frame.innerHTML = ''; document.body.classList.remove('modal-open'); if (last) last.focus(); };
+  if (modal) {
+    $$('[data-ytm]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); open(b.dataset.ytm, b.dataset.short === '1', b); }); });
+    $('.vclose', modal).addEventListener('click', close);
+    modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
+  }
 })();

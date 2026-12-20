@@ -1,0 +1,24 @@
+/* PackForge — adventurer's leather backpack, forge embers, hammered gold */
+body{
+  --bg:#1d140e;--bg2:#2a1d14;--ink:#f6e9d4;--muted:#c8ad8a;--accent:#e2a63b;--accent2:#ff7a3d;
+  --card:#2e2017;--card-ink:#f6e9d4;--line:rgba(226,166,59,.28);--radius:10px;
+  --font-head:"Palatino","Book Antiqua","Hoefler Text",Georgia,serif;--font-body:"Avenir Next",system-ui,sans-serif;
+  --btn-ink:#1d140e;--fx1:#ffb347;--fx2:#ff7a3d;--fx3:#ffd98a;--frame-border:6px solid #5a3b22;--frame-r:14px;
+  --hero-filter:blur(0) brightness(.75);--hero-op:.8;
+  background:radial-gradient(ellipse at 50% 120%,rgba(255,122,61,.22),transparent 60%),repeating-linear-gradient(45deg,rgba(255,255,255,.015) 0 6px,transparent 6px 12px),#1d140e
+}
+.hero-copy h1{text-transform:uppercase;letter-spacing:.06em;background:linear-gradient(#ffe39a,#e2a63b 55%,#a8701c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #3a2414)}
+.art-card{--art-border:3px solid #e2a63b;box-shadow:0 0 0 6px #2a1d14,0 0 0 8px #5a3b22,var(--shadow)}
+.feat{background:linear-gradient(#35251a,#2a1d14);border:2px solid #5a3b22;box-shadow:inset 0 0 0 4px #2a1d14,inset 0 0 0 5px rgba(226,166,59,.25)}
+.feat::after{content:"";position:absolute;inset:8px;border:1px dashed rgba(226,166,59,.3);border-radius:6px;pointer-events:none}
+.feat .fi{background:#1d140e;border:2px solid #e2a63b}
+.btn-main{border-radius:8px;background:linear-gradient(#f2c063,#c98a24);text-transform:uppercase;letter-spacing:.08em}
+/* toy: bag grid */
+.toy{background:linear-gradient(#5a3b22,#43291a);border:4px solid #2a1d14;border-radius:22px;box-shadow:inset 0 0 0 3px #7a5232,var(--shadow)}
+.tw-ladder{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.tw-rung{font:700 .78rem var(--font-head);padding:5px 10px;border-radius:6px;background:#2a1d14;opacity:.45;transition:all .3s}
+.tw-rung.lit{opacity:1;box-shadow:0 0 12px rgba(226,166,59,.6)}
+.tw-merge{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:12px;border-radius:12px;background:#2a1d14;min-height:140px;align-content:start}
+.tw-piece{aspect-ratio:1;border-radius:8px;border:2px dashed rgba(226,166,59,.35);background:#3a281b;font-size:1.7rem;cursor:pointer;position:relative}
+.tw-piece.t1{border:2px solid #9aa5b1}.tw-piece.t2{border:2px solid #4fb3ff;box-shadow:0 0 10px rgba(79,179,255,.4)}.tw-piece.t3{border:2px solid #c77dff;box-shadow:0 0 14px rgba(199,125,255,.5)}
+.tw-piece.sel{outline:3px solid #ffd98a}

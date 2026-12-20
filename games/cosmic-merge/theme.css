@@ -1,0 +1,31 @@
+/* Cosmic Merge — candy planets in a violet starry jar */
+body{
+  --bg:#160b3d;--bg2:#24116b;--ink:#fbf8ff;--muted:#c9bdf3;--accent:#ffd84d;--accent2:#7ef0c5;
+  --card:rgba(255,255,255,.08);--card-ink:#fbf8ff;--line:rgba(200,180,255,.22);--radius:26px;
+  --font-head:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold","Nunito",system-ui,sans-serif;
+  --btn-ink:#2a1460;--fx1:#ffffff;--fx2:#ffe9a8;--fx3:#b7a6ff;--frame-border:6px solid #3b1f9b;--frame-r:30px;
+  --hero-filter:blur(0) saturate(1.15);--hero-op:.55;
+  background:radial-gradient(900px 500px at 15% 0%,#3b1f9b 0%,transparent 60%),radial-gradient(800px 600px at 100% 30%,#5a1f8f 0%,transparent 55%),#160b3d
+}
+.hero-copy h1{background:linear-gradient(90deg,#ffd84d,#ff8fd0,#8fd3ff,#7ef0c5);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 rgba(0,0,0,.25))}
+.gp-hero::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:10%;border-radius:50%;z-index:1;background:radial-gradient(circle at 35% 30%,#ff9be0,#9b5bff 55%,#3b1f9b 80%);box-shadow:0 0 120px rgba(255,140,230,.45);opacity:.35;animation:orbit 18s linear infinite;pointer-events:none}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.art-card{border-radius:32px;--art-border:4px solid rgba(255,255,255,.35)}
+.btn,.store{border-radius:999px}
+.btn-main{box-shadow:0 6px 0 #c79d00,0 14px 30px rgba(255,216,77,.35)}
+.btn-main:active{transform:translateY(4px);box-shadow:0 2px 0 #c79d00}
+.feat{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));backdrop-filter:blur(6px)}
+.feat .fi{border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6,transparent 60%),#7b4dff}
+.feat:nth-child(2) .fi{background:radial-gradient(circle at 35% 30%,#fff6,transparent 60%),#ff6fae}
+.feat:nth-child(3) .fi{background:radial-gradient(circle at 35% 30%,#fff6,transparent 60%),#29c7a0}
+.feat:nth-child(4) .fi{background:radial-gradient(circle at 35% 30%,#fff6,transparent 60%),#ffb52e}
+/* toy: planet jar */
+.toy{background:linear-gradient(180deg,#2a1470,#1a0c48);border:4px solid rgba(255,255,255,.25);border-radius:36px}
+.tw-ladder{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:14px}
+.tw-rung{font-size:1.25rem;opacity:.3;filter:grayscale(1);transition:all .3s}
+.tw-rung.lit{opacity:1;filter:none;transform:scale(1.15)}
+.tw-merge{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;min-height:150px;align-content:end;padding:14px;border-radius:22px;background:rgba(0,0,0,.25);border:2px dashed rgba(255,255,255,.2)}
+.tw-piece{aspect-ratio:1;border-radius:50%;border:0;font-size:1.9rem;cursor:pointer;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),transparent 55%),var(--pc,#7b4dff);box-shadow:inset 0 -6px 0 rgba(0,0,0,.18);transition:transform .2s}
+.tw-piece:hover{transform:translateY(-3px)}
+.tw-piece.sel{outline:4px solid #ffd84d;transform:scale(1.08)}
+.tw-piece.t0{--pc:#8fd3ff}.tw-piece.t1{--pc:#7ef0c5}.tw-piece.t2{--pc:#ffb52e}.tw-piece.t3{--pc:#ff6fae}.tw-piece.t4{--pc:#b07bff}.tw-piece.t5{--pc:#ff7a59}.tw-piece.t6{--pc:#3ddc97}.tw-piece.t7{--pc:#5b8cff}.tw-piece.t8{--pc:#ff4fd8}.tw-piece.t9{--pc:#ffd84d}.tw-piece.t10{--pc:#ffffff}

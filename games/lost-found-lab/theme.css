@@ -1,0 +1,31 @@
+/* The Lost & Found Lab — warm wooden workshop, parchment tags, brass and teal */
+body{
+  --bg:#2b1c12;--bg2:#3a2618;--ink:#fbf1df;--muted:#d1b896;--accent:#f0b552;--accent2:#7fd1c3;
+  --card:#f6ead3;--card-ink:#3b2717;--line:rgba(240,181,82,.25);--radius:14px;
+  --font-head:"Rockwell","Hoefler Text",Georgia,serif;--font-body:"Avenir Next",system-ui,sans-serif;
+  --btn-ink:#2b1c12;--fx1:#ffd98a;--fx2:#fff1c9;--fx3:#f0b552;--frame-border:8px solid #6b4325;--frame-r:16px;
+  --hero-filter:blur(0) saturate(1.05) brightness(.8);--hero-op:.9;
+  background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 120px),linear-gradient(#2b1c12,#24170e)
+}
+.gp-hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 70% 20%,rgba(255,214,140,.25),transparent 50%);pointer-events:none}
+.hero-copy h1{color:#fbf1df;text-shadow:0 3px 0 #6b4325}
+.art-card{--art-border:10px solid #6b4325;border-radius:12px}
+.art-card::before{content:"No. 18";position:absolute;z-index:3;top:20px;left:-8px;background:#f6ead3;color:#3b2717;font:700 .85rem "Courier New",monospace;padding:6px 14px 6px 18px;border-radius:0 8px 8px 0;box-shadow:2px 3px 0 rgba(0,0,0,.3)}
+.feat{background:#f6ead3;border:0;border-radius:6px 22px 6px 6px;box-shadow:3px 5px 0 rgba(0,0,0,.3)}
+.feat::before{content:"";position:absolute;top:14px;right:14px;width:14px;height:14px;border-radius:50%;background:#2b1c12;box-shadow:inset 0 0 0 3px #b98b4a}
+.feat .fi{background:#e9d8b6}
+.panel{background:#3a2618;color:var(--ink);border-color:rgba(240,181,82,.3)}
+.faq details p{color:var(--muted)}
+.btn-main{border-radius:10px}
+/* toy: workbench */
+.toy{background:linear-gradient(#8a5a33,#6b4325);border:0;border-radius:10px;box-shadow:inset 0 6px 0 #a06c40,var(--shadow);color:#fbf1df}
+.tw-item{display:inline-block;font:800 1.5rem var(--font-head);background:#f6ead3;color:#3b2717;padding:14px 22px;border-radius:8px 24px 8px 8px;box-shadow:3px 5px 0 rgba(0,0,0,.3)}
+.tw-clues{margin:12px 0}
+.tw-clues .tw-chip{background:rgba(255,255,255,.15);color:#fff}
+.tw-owners{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tw-owner{display:flex;flex-direction:column;gap:2px;text-align:left;padding:12px;border-radius:10px;border:3px solid transparent;background:#f6ead3;color:#3b2717;cursor:pointer;font:600 .82rem var(--font-body);transition:transform .2s}
+.tw-owner strong{font:800 1.05rem var(--font-head)}
+.tw-owner:hover{transform:translateY(-3px)}
+.tw-owner.ok{border-color:#3fbf8a;background:#e2f8ec}
+.tw-owner.no{border-color:#d9534f;animation:shake .4s}
+@media (max-width:560px){.tw-owners{grid-template-columns:1fr}}
