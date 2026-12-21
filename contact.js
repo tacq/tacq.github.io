@@ -17,16 +17,16 @@
   'use strict';
 
   var CONFIG = {
-    // https://docs.google.com/forms/d/e/<FORM_ID>/formResponse
-    endpoint: '',
+    // Owner form "TACQ Games – Player Messages" (edit: docs.google.com/forms/d/1XSVCFiM69XDtpVb_NP9XfOa0JiytFw-3ug-bhynKfTs)
+    endpoint: 'https://docs.google.com/forms/d/e/1FAIpQLScE2kxMtdBX5Nu-4sqeEpaR6XsN5jlbH8FwSM9VaNH_d1P-6w/formResponse',
     entries: {
-      name: '',
-      email: '',
-      game: '',
-      platform: '',
-      player_id: '',
-      topic: '',
-      message: ''
+      name: 'entry.1585845259',
+      email: 'entry.1286518620',
+      game: 'entry.1132110871',
+      platform: 'entry.1385719949',
+      player_id: 'entry.62458821',
+      topic: 'entry.1588897830',
+      message: 'entry.1432583116'
     }
   };
 

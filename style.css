@@ -1130,3 +1130,4 @@ body { overflow-x: clip; }
 }
 .game-card .card-media img.focus-left { object-position: 30% center; }
 .contact-item .v { overflow-wrap: anywhere; }
+.game-card .card-media img.focus-right { object-position: 62% center; }
