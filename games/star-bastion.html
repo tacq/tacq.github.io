@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Star Bastion: Tower Defense — Space Station Tower Defense | 星际堡垒</title>
+  <meta name="description" content="Star Bastion: Tower Defense (星际堡垒) is a space tower defense for iOS and Android. Defend Bastion, the last lighthouse station, and its golden Starlight Beacon from the Voidborn swarm: 16 weapons, 40 levels × 3 difficulties, 5 sectors, 5 unique bosses, Void Surge endless mode and 15 languages. Coming soon.">
+  <meta name="theme-color" content="#080b1d">
+  <link rel="canonical" href="https://tacq.github.io/games/star-bastion.html">
+  <link rel="icon" type="image/png" href="img/star-bastion/favicon-64.png">
+  <link rel="apple-touch-icon" href="img/star-bastion/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Star Bastion: Tower Defense — Defend the last lighthouse station">
+  <meta property="og:description" content="Hold the starlanes against the Voidborn swarm: 16 weapons, 40 levels × 3 difficulties, 5 sectors and 5 unique bosses. Coming soon to iOS and Android in 15 languages.">
+  <meta property="og:url" content="https://tacq.github.io/games/star-bastion.html">
+  <meta property="og:image" content="https://tacq.github.io/games/img/star-bastion/feature.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="star-bastion/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳到正文">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Star Bastion home">
+        <img src="img/star-bastion/icon-192.png" alt="" width="38" height="38">
+        <span class="brand-word"><b>STAR</b> <i>BASTION</i></span>
+      </a>
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#story" data-zh="故事">Story</a>
+        <a href="#features" data-zh="玩法">Features</a>
+        <a href="#sectors" data-zh="星区">Sectors</a>
+        <a href="#weapons" data-zh="武器">Weapons</a>
+        <a href="#bosses" data-zh="首领">Bosses</a>
+        <a href="#screens" data-zh="截图">Screenshots</a>
+        <a href="#faq" data-zh="常见问题">FAQ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="lang-btn" type="button" id="lang-toggle" aria-label="Switch language">中文</button>
+        <a class="btn btn-coral btn-sm" href="#download" data-zh="获取游戏">Get Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div>
+          <p class="kicker" data-zh="太空塔防 · iOS &amp; ANDROID · 即将上线">Space Tower Defense · iOS &amp; Android · Coming soon</p>
+          <h1 class="hero-title">Star <span>Bastion</span></h1>
+          <p class="tagline" data-zh="守住最后的灯塔空间站，让星光信标永不熄灭。">Defend the last lighthouse station. Keep the Starlight Beacon shining.</p>
+          <p class="lede" data-zh="银河边缘漂浮着最后的灯塔空间站——堡垒。吞噬光芒的虚空族正从裂隙中蜂拥而出，企图熄灭它的金色星光信标。在六边形武器插槽上布置 16 种武器，守住发光的航道：应对关卡中途撕开的新裂隙、传送敌人的跃迁门，部署平台模块，一路穿越 5 大星区直抵黑洞核心。">
+            At the galaxy's edge floats Bastion, the last lighthouse station. The Voidborn, a swarm that eats light, pour out of rifts to snuff out its golden Starlight Beacon. Build 16 weapons on hex sockets, hold the glowing starlanes, survive rifts that tear open mid-level and jump gates that teleport the swarm, deploy platform modules, and tow Bastion through 5 sectors to the black-hole core.
+          </p>
+          <div class="cta-row" id="download">
+            <a class="btn btn-store" href="https://apps.apple.com/app/id6850387274" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small><span data-zh="即将登陆 App Store">Coming soon to the App Store</span> <span class="store-badge-note store-badge-soon" data-zh="即将上线">Coming soon</span></small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.starbastion" target="_blank" rel="noopener noreferrer">
+              <span>
+                <small><span data-zh="即将上线 / 内部测试中">Coming soon / internal testing</span> <span class="store-badge-note store-badge-soon" data-zh="即将上线">Coming soon</span></small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+            <a class="btn btn-ghost" href="#screens" data-zh="查看截图 ↓">See Screenshots ↓</a>
+          </div>
+          <ul class="chips" aria-label="Highlights">
+            <li data-zh="40 关 × 3 种难度">40 Levels × 3 Difficulties</li>
+            <li data-zh="16 种武器 · 5 位首领">16 Weapons · 5 Bosses</li>
+            <li data-zh="虚空狂潮无尽模式">Void Surge Endless Mode</li>
+            <li data-zh="支持 15 种语言">15 Languages</li>
+          </ul>
+        </div>
+
+        <div class="hero-stage">
+          <img class="hero-key" src="img/star-bastion/key-art.jpg" alt="Star Bastion key art: the lighthouse station fires its golden Starlight Beacon into a violet rift while turrets on hex platforms fight the Voidborn swarm and ARC the drone flies past" width="1080" height="1920">
+          <div class="hero-stage-cap" data-zh="堡垒、星光信标与小无人机 ARC">Bastion, the Starlight Beacon and ARC the drone</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="At a glance">
+      <div class="wrap stats-inner">
+        <div class="stat"><b>40</b><span data-zh="战役关卡">Campaign Levels</span></div>
+        <div class="stat"><b>3</b><span data-zh="难度：普通 / 困难 / 噩梦">Difficulties</span></div>
+        <div class="stat"><b>16</b><span data-zh="三阶武器">3-Tier Weapons</span></div>
+        <div class="stat"><b>5</b><span data-zh="星区与首领">Sectors &amp; Bosses</span></div>
+        <div class="stat"><b>15</b><span data-zh="种语言">Languages</span></div>
+      </div>
+    </section>
+
+    <!-- STORY & CREW -->
+    <section class="section" id="story">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="世界观故事">The Story</p>
+          <h2 data-zh="最后的信标，最后的防线">The last Beacon. The last line.</h2>
+          <p data-zh="堡垒的金色星光信标为迷途的殖民舰指引归途。直到一道品红色裂隙撕裂开来，吞噬星光的虚空族蜂拥而出。你是新任守望者：在航道旁的六边形插槽上建造武器，守住信标，然后拖着堡垒一个星区一个星区地前进，直到虫群的源头——黑洞。">
+            Bastion's golden Starlight Beacon guides lost colony ships home — until a magenta rift tears open and the Voidborn swarm pours out, eating the light of the stars. You are the new Warden: build weapons on the hex sockets beside the lanes, keep the Beacon shining, then tow Bastion sector by sector to the black hole the swarm comes from.
+          </p>
+        </header>
+        <div class="crew-grid">
+          <article class="crew-card">
+            <img src="img/star-bastion/arc-happy.png" alt="ARC, the round white helper drone, smiling" width="287" height="331" loading="lazy">
+            <div>
+              <span class="crew-tag" data-zh="助手无人机">Helper drone</span>
+              <h3>ARC</h3>
+              <p data-zh="圆滚滚的维修无人机，也是你的教练。ARC 会在第一关手把手教你建造，在需要时给出提示，还会时不时送你一份小礼物。">A round little repair drone and your coach. ARC walks you through your first build, pops up with tips when you need them, and sometimes brings a small gift.</p>
+            </div>
+          </article>
+          <article class="crew-card">
+            <img src="img/star-bastion/vega-smile.png" alt="Captain Vega, Bastion's commander, smiling" width="304" height="421" loading="lazy">
+            <div>
+              <span class="crew-tag" data-zh="故事讲述者">Story voice</span>
+              <h3 data-zh="维加舰长">Captain Vega</h3>
+              <p data-zh="堡垒的指挥官。她在序章漫画和每个星区的结局漫画里讲述旅程——即使前方就是黑洞，她依然勇敢地微笑。">Bastion's commander. She tells the story in the prologue comic and in every sector-ending comic — and still smiles bravely when the black hole comes into view.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section-alt" id="features">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="核心玩法">Features</p>
+          <h2 data-zh="每一关都是一座不同的浮空空间站">Every level is a different floating station</h2>
+          <p data-zh="新的航道形状、新的插槽布局、新的威胁——塔防的经典乐趣，加上太空特有的花样。">New lane shapes, new socket layouts, new threats — classic tower defense with a space twist.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⬡</div>
+            <h3 data-zh="六边形武器插槽">Hex weapon sockets</h3>
+            <p data-zh="在航道旁发光的六边形插槽上建造并升级武器，把弯道内侧变成火力网。">Build and upgrade weapons on glowing hex sockets beside the lane, and turn every bend into a kill zone.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✦</div>
+            <h3 data-zh="中途开启的裂隙">Rifts open mid-level</h3>
+            <p data-zh="注意警示灯：关卡中途会撕开第二道裂隙，带来一条全新的航道。提前做好准备！">Watch the warning light: a second rift tears open mid-level and adds a brand-new lane. Be ready for it!</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⇄</div>
+            <h3 data-zh="跃迁门与 EMP 尖塔">Jump gates &amp; the EMP Spire</h3>
+            <p data-zh="跃迁门会把虚空族传送到航道更远处。在附近建一座 EMP 尖塔即可干扰并封锁它。">Jump gates teleport the Voidborn further down the lane. Build an EMP Spire nearby to jam them.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">▣</div>
+            <h3 data-zh="可部署平台模块">Deployable platform modules</h3>
+            <p data-zh="用信用点购买平台模块，在最需要的位置扩建空间站，开辟新的武器插槽。">Spend credits on platform modules to extend the station exactly where you need new weapon sockets.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">★</div>
+            <h3 data-zh="星图、研究与每日任务">Star Chart, research &amp; daily quests</h3>
+            <p data-zh="在星图上规划航程，用星星解锁研究升级（可免费重置），每天完成 3 个新的每日任务。">Plot your course on the Star Chart, spend stars on research (free respec), and take on 3 fresh daily quests every day.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">∞</div>
+            <h3 data-zh="虚空狂潮无尽模式">Void Surge endless mode</h3>
+            <p data-zh="击败第一位星区首领后解锁：虚空族一波接一波永不停歇，看看你能坚持多少波。">Unlocked after the first sector boss: the Voidborn keep coming wave after wave. How long can you hold?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 SECTORS -->
+    <section class="section" id="sectors">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="5 大星区 · 40 关 × 3 种难度">5 Sectors · 40 Levels × 3 Difficulties</p>
+          <h2 data-zh="拖着堡垒穿越五大星区">Tow Bastion through five sectors</h2>
+          <p data-zh="每个星区 8 关，第 8 关是首领战；每一关都可以用普通、困难、噩梦三种难度挑战。">Eight levels per sector with a boss fight at the end, and every level can be played on Normal, Hard and Nightmare.</p>
+        </header>
+        <div class="realm-grid">
+          <article class="realm-card">
+            <img src="img/star-bastion/sector-orbital.jpg" alt="Orbital Ring: a ringed blue planet in deep space" width="720" height="432" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="星区 1 · 1-8 关">Sector 1 · Lv 1–8</span>
+              <h3 data-zh="轨道环">Orbital Ring</h3>
+              <p data-zh="钢铁平台与太阳能板，脚下就是蔚蓝星球。">Steel platforms and solar panels, with a blue world turning below.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="img/star-bastion/sector-asteroid.jpg" alt="Asteroid Belt: a cratered asteroid among drifting rocks" width="720" height="432" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="星区 2 · 9-16 关">Sector 2 · Lv 9–16</span>
+              <h3 data-zh="小行星带">Asteroid Belt</h3>
+              <p data-zh="漂浮的岩石岛屿与采矿钻机。">Drifting rock islands and old mining rigs.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="img/star-bastion/sector-ice.jpg" alt="Ice Moon Cryon: a cracked frozen moon" width="720" height="432" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="星区 3 · 17-24 关">Sector 3 · Lv 17–24</span>
+              <h3 data-zh="冰月克莱恩">Ice Moon Cryon</h3>
+              <p data-zh="冰原与冰封的穹顶。">Ice sheets and frozen domes.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="img/star-bastion/sector-gas.jpg" alt="Gas Giant Zephyra: a banded gas giant" width="720" height="432" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="星区 4 · 25-32 关">Sector 4 · Lv 25–32</span>
+              <h3 data-zh="气态巨星泽菲拉">Gas Giant Zephyra</h3>
+              <p data-zh="风暴云层中的浮空平台。">Floating gas platforms inside the storm bands.</p>
+            </div>
+          </article>
+          <article class="realm-card">
+            <img src="img/star-bastion/sector-void.jpg" alt="Black-Hole Core: a glowing accretion ring around a black hole" width="720" height="432" loading="lazy">
+            <div class="realm-body">
+              <span class="realm-tag" data-zh="星区 5 · 33-40 关">Sector 5 · Lv 33–40</span>
+              <h3 data-zh="黑洞核心">Black-Hole Core</h3>
+              <p data-zh="暗物质环与引力透镜——虫群的源头。">Dark-matter rings and gravity lensing — where the swarm comes from.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16 WEAPONS -->
+    <section class="section section-alt" id="weapons">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="16 种武器">16 Weapons</p>
+          <h2 data-zh="对地、对空、航道地雷、滚动陨石、无人机、EMP……">Ground, air, lane mines, rolling asteroids, drones, EMP…</h2>
+          <p data-zh="每种武器都有 3 阶升级，相邻摆放特定组合还能触发共鸣连携。武器随战役进度逐步解锁。">Every weapon has 3 upgrade tiers, and some neighbours link up into Resonance combos. Weapons unlock as you progress through the campaign.</p>
+        </header>
+        <div class="unit-grid">
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-blaster.png" alt="Pulse Cannon" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="脉冲炮 · Pulse Cannon">Pulse Cannon</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 1 关">Ground &amp; Air · Lv 1</div>
+              <p data-zh="快速单体射击，可靠的入门武器。">Fast single shots — the reliable starter.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-frost.png" alt="Cryo Field" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="冷冻力场 · Cryo Field">Cryo Field</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 1 关">Ground &amp; Air · Lv 1</div>
+              <p data-zh="范围减速光环，让敌群在弯道上慢下来。">Slowing aura that holds crowds in the bends.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-mortar.png" alt="Plasma Mortar" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="等离子迫击炮 · Plasma Mortar">Plasma Mortar</h3>
+              <div class="unit-meta" data-zh="仅对地 · 第 2 关">Ground · Lv 2</div>
+              <p data-zh="远程溅射伤害，专克密集敌群。">Long-range splash for packed swarms.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-flak.png" alt="Flak Turret" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="防空炮塔 · Flak Turret">Flak Turret</h3>
+              <div class="unit-meta" data-zh="仅对空 · 第 3 关">Air only · Lv 3</div>
+              <p data-zh="爆裂防空弹，对飞行单位伤害极高。">Burst flak that shreds flyers.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-guards.png" alt="Marine Barracks" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="陆战兵营 · Marine Barracks">Marine Barracks</h3>
+              <div class="unit-meta" data-zh="派出陆战队 · 第 4 关">Spawns marines · Lv 4</div>
+              <p data-zh="陆战队员上航道拦截敌人，集结点可随时移动。">Marines block the lane; move their rally point any time.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-zapper.png" alt="Tesla Arc" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="特斯拉电弧 · Tesla Arc">Tesla Arc</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 5 关">Ground &amp; Air · Lv 5</div>
+              <p data-zh="连锁闪电，无视护甲。">Chain lightning that ignores armour.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-boulder.png" alt="Rolling Asteroid" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="滚动陨石 · Rolling Asteroid">Rolling Asteroid</h3>
+              <div class="unit-meta" data-zh="航道武器 · 第 6 关">Lane weapon · Lv 6</div>
+              <p data-zh="陨石沿航道滚向敌潮，碾压并击退整列敌人。">Rolls a rock down the lane, crushing and knocking back a whole line.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-sprout.png" alt="Credit Refinery" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="信用点精炼厂 · Credit Refinery">Credit Refinery</h3>
+              <div class="unit-meta" data-zh="经济 · 第 7 关">Economy · Lv 7</div>
+              <p data-zh="每波产出额外信用点。">Earns bonus credits every wave.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-pinwheel.png" alt="Railgun" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="轨道炮 · Railgun">Railgun</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 9 关">Ground &amp; Air · Lv 9</div>
+              <p data-zh="长距离直线穿透。">Long piercing line shots.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-rocket.png" alt="Missile Pod" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="导弹巢 · Missile Pod">Missile Pod</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 11 关">Ground &amp; Air · Lv 11</div>
+              <p data-zh="超远射程的追踪爆破导弹。">Very long-range homing missiles with a blast.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-spikes.png" alt="Mine Layer" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="布雷器 · Mine Layer">Mine Layer</h3>
+              <div class="unit-meta" data-zh="航道地雷 · 第 13 关">Lane mines · Lv 13</div>
+              <p data-zh="直接在航道上布设地雷。">Lays mines right on the lane.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-sunbeam.png" alt="Laser Beam" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="激光束 · Laser Beam">Laser Beam</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 17 关">Ground &amp; Air · Lv 17</div>
+              <p data-zh="持续锁定伤害不断攀升，首领杀手。">A ramping beam — the boss killer.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-drones.png" alt="Drone Hangar" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="无人机机库 · Drone Hangar">Drone Hangar</h3>
+              <div class="unit-meta" data-zh="派出无人机 · 第 19 关">Spawns drones · Lv 19</div>
+              <p data-zh="无人机追击并拦截飞行敌人。">Drones that chase and intercept flyers.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-anchor.png" alt="Gravity Well" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="重力井 · Gravity Well">Gravity Well</h3>
+              <div class="unit-meta" data-zh="仅对地 · 第 22 关">Ground · Lv 22</div>
+              <p data-zh="重击敌人，把它们拉回并眩晕。">Heavy hits that pull foes back and stun them.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-cactus.png" alt="Flamethrower" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="火焰喷射器 · Flamethrower">Flamethrower</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 25 关">Ground &amp; Air · Lv 25</div>
+              <p data-zh="叠加灼烧，无视护甲。">Stacking burn that cuts through armour.</p>
+            </div>
+          </article>
+          <article class="unit-card">
+            <div class="unit-art"><img src="img/star-bastion/w-emp.png" alt="EMP Spire" loading="lazy"></div>
+            <div class="unit-info">
+              <h3 data-zh="EMP尖塔 · EMP Spire">EMP Spire</h3>
+              <div class="unit-meta" data-zh="对地对空 · 第 33 关">Ground &amp; Air · Lv 33</div>
+              <p data-zh="剥离护盾、干扰跃迁门与敌人技能。">Strips shields and jams jump gates and enemy abilities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 BOSSES -->
+    <section class="section" id="bosses">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="5 位星区首领">5 Sector Bosses</p>
+          <h2 data-zh="每个星区都有自己独特的首领">Every sector ends with its own unique boss</h2>
+          <p data-zh="第 8 / 16 / 24 / 32 / 40 关是首领战。每位首领都有自己的招式与克制方法，还会搭配本星区的原生虚空族。">Levels 8, 16, 24, 32 and 40 are boss fights. Each boss has its own moves and counters, backed by the sector's native Voidborn.</p>
+        </header>
+        <div class="boss-grid">
+          <article class="boss-card">
+            <div class="boss-art"><img src="img/star-bastion/boss-ravager-titan.png" alt="Ravager Titan, boss of the Orbital Ring" width="630" height="640" loading="lazy"></div>
+            <div class="boss-body">
+              <span class="realm-tag" data-zh="轨道环 · 第 8 关">Orbital Ring · Lv 8</span>
+              <h3 data-zh="掠夺泰坦">Ravager Titan</h3>
+              <p data-zh="以闪电冲刺发起冲锋。分散布置炮台，以免一次冲刺就全军覆没。">Charges with lightning dashes. Spread your guns so one dash can't break them all.</p>
+            </div>
+          </article>
+          <article class="boss-card">
+            <div class="boss-art"><img src="img/star-bastion/boss-rockmaw.png" alt="Rockmaw Leviathan, boss of the Asteroid Belt" width="565" height="640" loading="lazy"></div>
+            <div class="boss-body">
+              <span class="realm-tag" data-zh="小行星带 · 第 16 关">Asteroid Belt · Lv 16</span>
+              <h3 data-zh="岩喉利维坦">Rockmaw Leviathan</h3>
+              <p data-zh="钻到航道下方并震晕你的武器。每次它出土时都要狠狠打击。">Burrows under the lane and quakes your weapons. Hit it hard every time it surfaces.</p>
+            </div>
+          </article>
+          <article class="boss-card">
+            <div class="boss-art"><img src="img/star-bastion/boss-cryo-juggernaut.png" alt="Cryo Juggernaut, boss of Ice Moon Cryon" width="640" height="559" loading="lazy"></div>
+            <div class="boss-body">
+              <span class="realm-tag" data-zh="冰月克莱恩 · 第 24 关">Ice Moon Cryon · Lv 24</span>
+              <h3 data-zh="冷冻巨兽">Cryo Juggernaut</h3>
+              <p data-zh="身披冰川装甲，吐息会冻结武器。先击碎它的装甲！">Wears glacier armour and freezes weapons with its breath. Crack the armour first!</p>
+            </div>
+          </article>
+          <article class="boss-card">
+            <div class="boss-art"><img src="img/star-bastion/boss-dreadnought.png" alt="Storm Dreadnought, boss of Gas Giant Zephyra" width="640" height="574" loading="lazy"></div>
+            <div class="boss-body">
+              <span class="realm-tag" data-zh="气态巨星泽菲拉 · 第 32 关">Gas Giant Zephyra · Lv 32</span>
+              <h3 data-zh="风暴无畏舰">Storm Dreadnought</h3>
+              <p data-zh="给自己套上护盾并发射孢子舱。护盾消失时持续输出！">Shields itself and launches spore pods. Keep damage on it while the shield is down.</p>
+            </div>
+          </article>
+          <article class="boss-card">
+            <div class="boss-art"><img src="img/star-bastion/boss-maw.png" alt="Void Sovereign, final boss of the Black-Hole Core" width="629" height="640" loading="lazy"></div>
+            <div class="boss-body">
+              <span class="realm-tag" data-zh="黑洞核心 · 第 40 关">Black-Hole Core · Lv 40</span>
+              <h3 data-zh="虚空君主">Void Sovereign</h3>
+              <p data-zh="从事件视界中升起的最终首领。它会沉默武器并遮蔽虫群——拿出你的全部实力！">The final boss, rising from the event horizon. It silences weapons and veils the swarm — everything you have, now!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section section-alt" id="screens">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="实机画面">Screenshots</p>
+          <h2 data-zh="点击查看大图">Tap any screen for full view</h2>
+        </header>
+        <div class="shots">
+          <button class="shot" type="button"><img src="img/star-bastion/shot-1-home.jpg" alt="Star Bastion home screen" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-2-boss-rift.jpg" alt="Boss fight as a rift opens mid-level" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-3-ice-moon.jpg" alt="Battle on Ice Moon Cryon" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-4-jump-gate.jpg" alt="Jump gates teleporting the Voidborn along the lane" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-5-star-chart.jpg" alt="Star Chart campaign map" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-6-gas-giant.jpg" alt="Battle on Gas Giant Zephyra" loading="lazy"></button>
+          <button class="shot" type="button"><img src="img/star-bastion/shot-7-shop.jpg" alt="Shop with tools, Warden Perks and free crystals" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow" data-zh="常见问题与支持">FAQ &amp; Support</p>
+          <h2 data-zh="出发前你需要知道的">Good to know before you launch</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary data-zh="什么时候可以玩到？">When can I play?</summary>
+            <p data-zh="《星际堡垒》即将登陆 App Store；Google Play 版本目前处于内部测试阶段，即将上线。上线后本页的商店按钮会直接通往下载页面。">Star Bastion is coming soon to the App Store, and the Google Play version is in internal testing now. Once it's live, the store buttons on this page take you straight to the download.</p>
+          </details>
+          <details>
+            <summary data-zh="游戏免费吗？会不会花钱才能赢？">Is it free? Is it pay-to-win?</summary>
+            <p data-zh="游戏免费游玩。广告和内购都是可选的，绝不付费取胜：全部 40 关、16 种武器和 3 种难度都能靠游玩解锁。可选的「去除广告」会关闭插屏广告；奖励视频只在你主动点击时播放。">Free to play. Ads and purchases are optional and never pay-to-win: all 40 levels, 16 weapons and 3 difficulties are earned by playing. An optional Remove Ads purchase turns off interstitials, and rewarded videos only play when you choose to watch one.</p>
+          </details>
+          <details>
+            <summary data-zh="三种难度有什么区别？">How do the three difficulties work?</summary>
+            <p data-zh="每一关都有普通、困难、噩梦三种难度。困难和噩梦会带来更强壮、带装甲和迅捷的虚空族、更少的初始信用点以及更多限制，但也会给更多水晶奖励。">Every level can be played on Normal, Hard and Nightmare. Hard and Nightmare bring tougher, armoured and swift Voidborn, fewer starting credits and extra limits — and bigger crystal rewards.</p>
+          </details>
+          <details>
+            <summary data-zh="虚空狂潮是什么？">What is Void Surge?</summary>
+            <p data-zh="虚空狂潮是无尽模式，击败第一位星区首领（第 8 关）后解锁。虚空族会一波接一波地涌来，看看你能坚持多少波。">Void Surge is the endless mode, unlocked after you beat the first sector boss (level 8). The Voidborn come wave after wave — see how long you can hold.</p>
+          </details>
+          <details>
+            <summary data-zh="支持哪些语言？">Which languages are supported?</summary>
+            <p data-zh="15 种语言：英语、简体中文、繁體中文、日语、韩语、西班牙语、巴西葡萄牙语、法语、德语、俄语、意大利语、土耳其语、印尼语、越南语和泰语。">15 languages: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, French, German, Russian, Italian, Turkish, Indonesian, Vietnamese and Thai.</p>
+          </details>
+          <details>
+            <summary data-zh="如何反馈问题或联系开发者？">How do I report a bug or contact the developer?</summary>
+            <p>
+              <span data-zh="发送邮件至">Email</span>
+              <a href="mailto:zrl0420@gmail.com?subject=Star%20Bastion%20Support">zrl0420@gmail.com</a>
+              <span data-zh="，请附上设备型号与问题描述，我们会尽快回复。隐私政策：">with your device model and a short description and we'll get back to you. Privacy policy:</span>
+              <a href="../star-bastion/privacy.html">tacq.github.io/star-bastion/privacy.html</a>
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="wrap">
+        <img class="final-icon" src="img/star-bastion/icon-192.png" alt="Star Bastion app icon" width="96" height="96" loading="lazy">
+        <h2 data-zh="守住航道，让信标长明！">Hold the lanes. Keep the Beacon shining!</h2>
+        <p data-zh="40 关 × 3 种难度 · 5 大星区 · 16 种武器 · 5 位首领 · 15 种语言">40 Levels × 3 Difficulties · 5 Sectors · 16 Weapons · 5 Bosses · 15 Languages</p>
+        <div class="cta-row">
+          <a class="btn btn-store" href="https://apps.apple.com/app/id6850387274" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small><span data-zh="即将登陆 App Store">Coming soon to the App Store</span> <span class="store-badge-note store-badge-soon" data-zh="即将上线">Coming soon</span></small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.tacq.starbastion" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small><span data-zh="即将上线 / 内部测试中">Coming soon / internal testing</span> <span class="store-badge-note store-badge-soon" data-zh="即将上线">Coming soon</span></small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Renlong Zhang &middot; Star Bastion: Tower Defense / 星际堡垒</p>
+      <nav aria-label="Footer">
+        <a href="../star-bastion/privacy.html" data-zh="隐私政策">Privacy Policy</a>
+        <a href="mailto:zrl0420@gmail.com" data-zh="联系支持">Contact Support</a>
+        <a href="index.html" data-zh="全部游戏">All Games</a>
+        <a href="../index.html" data-zh="开发者主页">Developer Home</a>
+      </nav>
+      <p class="fine" data-zh="Apple、App Store 为 Apple Inc. 商标；Google Play 为 Google LLC 商标。">Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="data:," alt="">
+  </dialog>
+
+  <script src="star-bastion/site.js"></script>
+</body>
+</html>
